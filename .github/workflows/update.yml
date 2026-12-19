@@ -1,8 +1,8 @@
 name: Update Seshat datasets
 
 on:
-  schedule:
-    - cron: "0 6 1 * *"
+  # Frozen: the files are dated releases (e.g. agri_dataset.07.2020.csv) and Seshat's download links now serve
+  # different columns, so the monthly refresh failed every month from July 2026. Manual runs only.
   workflow_dispatch:
 
 permissions:
