@@ -1,0 +1,1113 @@
+{
+  "name": "seshat",
+  "title": "Seshat Global History Databank",
+  "description": "Around 3000 BCE the largest state in this data had about 1 million people; by 1938 the British Empire had over 500 million. Population, territory, government, writing, warfare, religion and crises for 626 past societies, from the Stone Age to modern times, coded by the Seshat project.",
+  "keywords": [
+    "seshat",
+    "global history databank",
+    "historical data",
+    "history of civilizations",
+    "social complexity",
+    "cliodynamics",
+    "historical population",
+    "ancient empires dataset",
+    "moralizing gods",
+    "societal collapse"
+  ],
+  "status": "structured",
+  "homepage": "https://seshat-db.com",
+  "version": "Polaris-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Seshat: Global History Databank, Polaris-2026 release",
+      "path": "https://seshatdatabank.info/data"
+    },
+    {
+      "title": "Polaris2026.xlsx, the release file on GitHub",
+      "path": "https://github.com/Seshat-Global-History-Databank/build_polaris_dataset"
+    },
+    {
+      "title": "Seshat database (codebook and names of crises)",
+      "path": "https://seshat-db.com"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-29"
+  },
+  "resources": [
+    {
+      "name": "polities",
+      "path": "data/polities.csv",
+      "title": "The 626 polities",
+      "description": "One row per polity: name, region and dates.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "polity_id",
+            "type": "string",
+            "description": "Seshat's code for the polity.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the polity and, often, its period.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Seshat region.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "home_area",
+            "type": "string",
+            "description": "Seshat's natural geographic area, such as Latium or the Kachi Plain, for polities in its original 35-area sample. Empty for the rest."
+          },
+          {
+            "name": "start_year",
+            "type": "integer",
+            "description": "First year. Negative years are BCE.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "end_year",
+            "type": "integer",
+            "description": "Last year. Negative years are BCE.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "variables_coded",
+            "type": "integer",
+            "description": "How many of the 160 variables have at least one value for this polity."
+          },
+          {
+            "name": "seshat_number",
+            "type": "integer",
+            "description": "Number used in Seshat's web addresses: https://seshat-db.com/core/polity/<number>."
+          }
+        ],
+        "primaryKey": [
+          "polity_id"
+        ]
+      }
+    },
+    {
+      "name": "observations",
+      "path": "data/observations.csv",
+      "title": "Every coded fact",
+      "description": "One row per fact: a polity, a variable, its value, and the years it applies to if they differ from the polity as a whole.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "row_id",
+            "type": "integer",
+            "description": "Row number in this release. Not stable between releases.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "polity_id",
+            "type": "string",
+            "description": "Seshat's code for the polity (a state, empire, chiefdom or culture in one period). Links to polities.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "variable",
+            "type": "string",
+            "description": "What was coded. Defined in variables.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "For coded variables: present, absent, unknown, absent_to_present or present_to_absent (changed during the period). For text variables: the text. Empty for number variables."
+          },
+          {
+            "name": "certainty",
+            "type": "string",
+            "description": "How sure Seshat is of a code: confident, inferred (from indirect evidence) or suspected. Empty for text and numbers, and where the source file does not say, which includes nearly all the moralizing religion variables.",
+            "constraints": {
+              "enum": [
+                "confident",
+                "inferred",
+                "suspected"
+              ]
+            }
+          },
+          {
+            "name": "number_from",
+            "type": "number",
+            "description": "For number variables: the low end of a range, or the value at the start of the period. The unit is in variables.csv."
+          },
+          {
+            "name": "number_to",
+            "type": "number",
+            "description": "The high end of a range, or the value at the end of the period. Can be lower than number_from where something shrank."
+          },
+          {
+            "name": "year_from",
+            "type": "integer",
+            "description": "First year the value applies to. Empty means the whole life of the polity. Negative years are BCE."
+          },
+          {
+            "name": "year_to",
+            "type": "integer",
+            "description": "Last year the value applies to. Empty if only one year, or none, is given. Negative years are BCE."
+          },
+          {
+            "name": "is_disputed",
+            "type": "boolean",
+            "description": "Seshat marks the value as disputed among experts."
+          },
+          {
+            "name": "is_uncertain",
+            "type": "boolean",
+            "description": "Seshat marks the value as uncertain."
+          }
+        ],
+        "primaryKey": [
+          "row_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "polity_id",
+            "reference": {
+              "resource": "polities",
+              "fields": "polity_id"
+            }
+          },
+          {
+            "fields": "variable",
+            "reference": {
+              "resource": "variables",
+              "fields": "variable"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "variables",
+      "path": "data/variables.csv",
+      "title": "What each variable means",
+      "description": "One row per variable, with Seshat's own definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "variable",
+            "type": "string",
+            "description": "Name used in observations.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable name."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "General, Social Complexity, Warfare or Religion."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Seshat's category within the group."
+          },
+          {
+            "name": "value_type",
+            "type": "string",
+            "description": "code (present or absent), number or text.",
+            "constraints": {
+              "enum": [
+                "code",
+                "number",
+                "text"
+              ]
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of number variables."
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition from Seshat's codebook."
+          },
+          {
+            "name": "polities_coded",
+            "type": "integer",
+            "description": "Polities with at least one value."
+          },
+          {
+            "name": "observations",
+            "type": "integer",
+            "description": "Rows in observations.csv."
+          }
+        ],
+        "primaryKey": [
+          "variable"
+        ]
+      }
+    },
+    {
+      "name": "crises",
+      "path": "data/crises.csv",
+      "title": "166 crises and what happened",
+      "description": "One row per crisis, with 21 possible consequences.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "polity_id",
+            "type": "string",
+            "description": "Seshat's code for the polity (a state, empire, chiefdom or culture in one period). Links to polities.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "polity",
+            "type": "string",
+            "description": "Name of the polity."
+          },
+          {
+            "name": "crisis",
+            "type": "string",
+            "description": "Name of the crisis. Empty for two that have no match in the live Seshat database."
+          },
+          {
+            "name": "year_from",
+            "type": "integer",
+            "description": "First year. Negative years are BCE.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year_to",
+            "type": "integer",
+            "description": "Last year. Negative years are BCE."
+          },
+          {
+            "name": "next_polity_id",
+            "type": "string",
+            "description": "The other polity Seshat links to the crisis, often the successor."
+          },
+          {
+            "name": "population_decline",
+            "type": "string",
+            "description": "Population decline. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "population_collapse",
+            "type": "string",
+            "description": "Population collapse. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "epidemic",
+            "type": "string",
+            "description": "Epidemic. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "elite_downward_mobility",
+            "type": "string",
+            "description": "Elite downward mobility. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "elite_extermination",
+            "type": "string",
+            "description": "Elite extermination. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "uprising",
+            "type": "string",
+            "description": "Uprising. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "revolution",
+            "type": "string",
+            "description": "Revolution. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "successful_revolution",
+            "type": "string",
+            "description": "Successful revolution. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "civil_war",
+            "type": "string",
+            "description": "Civil war. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "lasted_over_a_century",
+            "type": "string",
+            "description": "Lasted over a century. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "fragmentation",
+            "type": "string",
+            "description": "Fragmentation. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "capital_lost",
+            "type": "string",
+            "description": "Capital lost. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "external_conquest",
+            "type": "string",
+            "description": "External conquest. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "ruler_assassinated",
+            "type": "string",
+            "description": "Ruler assassinated. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "ruler_deposed",
+            "type": "string",
+            "description": "Ruler deposed. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "constitution_change",
+            "type": "string",
+            "description": "Constitution change. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "labour_change",
+            "type": "string",
+            "description": "Labour change. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "unfree_labour_change",
+            "type": "string",
+            "description": "Unfree labour change. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "suffrage_change",
+            "type": "string",
+            "description": "Suffrage change. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "public_goods_change",
+            "type": "string",
+            "description": "Public goods change. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          },
+          {
+            "name": "religion_change",
+            "type": "string",
+            "description": "Religion change. present, absent, unknown or disputed; inferred_ or suspected_ in front where Seshat is less sure.",
+            "constraints": {
+              "enum": [
+                "present",
+                "absent",
+                "unknown",
+                "inferred_present",
+                "inferred_absent",
+                "suspected_present",
+                "suspected_absent",
+                "disputed"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "polity_id",
+          "year_from"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "polity_id",
+            "reference": {
+              "resource": "polities",
+              "fields": "polity_id"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "polity-scale",
+      "path": "data/polity-scale.csv",
+      "title": "Population, territory and largest settlement",
+      "description": "Size estimates with one year each, ready to chart.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "row_id",
+            "type": "integer",
+            "description": "Row number in this release.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "population (people), territory_km2, or largest_settlement (people).",
+            "constraints": {
+              "enum": [
+                "population",
+                "territory_km2",
+                "largest_settlement"
+              ],
+              "required": true
+            }
+          },
+          {
+            "name": "polity_id",
+            "type": "string",
+            "description": "Seshat's code for the polity (a state, empire, chiefdom or culture in one period). Links to polities.csv.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "polity",
+            "type": "string",
+            "description": "Name of the polity."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Seshat region."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Middle of the years the estimate covers. Negative years are BCE.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year_basis",
+            "type": "string",
+            "description": "estimate: Seshat dates the figure. polity_midpoint: no date given, so this is the middle of the life of the polity.",
+            "constraints": {
+              "enum": [
+                "estimate",
+                "polity_midpoint"
+              ]
+            }
+          },
+          {
+            "name": "number_from",
+            "type": "number",
+            "description": "As in observations.csv."
+          },
+          {
+            "name": "number_to",
+            "type": "number",
+            "description": "As in observations.csv."
+          },
+          {
+            "name": "midpoint",
+            "type": "number",
+            "description": "Halfway between number_from and number_to."
+          },
+          {
+            "name": "issue",
+            "type": "string",
+            "description": "Why we doubt the value. Empty for all but one row."
+          }
+        ],
+        "primaryKey": [
+          "row_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "polity_id",
+            "reference": {
+              "resource": "polities",
+              "fields": "polity_id"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "beliefs-by-century",
+      "path": "data/beliefs-by-century.csv",
+      "title": "Belief in gods that punish wrongdoing, 1500 BCE to 1750 CE",
+      "description": "Share of polities with each belief, every 250 years.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Marker year. Negative years are BCE.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "any_punishment_pct",
+            "type": "number",
+            "description": "Percent with a belief that gods or other supernatural forces punish or reward moral behaviour."
+          },
+          {
+            "name": "any_punishment_polities",
+            "type": "integer",
+            "description": "Polities behind that percentage."
+          },
+          {
+            "name": "after_death_pct",
+            "type": "number",
+            "description": "Percent with a belief in punishment after death."
+          },
+          {
+            "name": "after_death_polities",
+            "type": "integer",
+            "description": "Polities behind that percentage."
+          },
+          {
+            "name": "main_concern_pct",
+            "type": "number",
+            "description": "Percent where punishing wrongdoing is the main concern of the supernatural."
+          },
+          {
+            "name": "main_concern_polities",
+            "type": "integer",
+            "description": "Polities behind that percentage."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "crisis-consequences",
+      "path": "data/crisis-consequences.csv",
+      "title": "How often each consequence came with a crisis",
+      "description": "Totals from crises.csv.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "consequence",
+            "type": "string",
+            "description": "What happened.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crises_with",
+            "type": "integer",
+            "description": "Crises where it happened (including inferred and suspected)."
+          },
+          {
+            "name": "crises_without",
+            "type": "integer",
+            "description": "Crises where it did not."
+          },
+          {
+            "name": "crises_unknown",
+            "type": "integer",
+            "description": "Crises where it is unknown or disputed."
+          },
+          {
+            "name": "pct_of_known",
+            "type": "integer",
+            "description": "crises_with as a percent of crises_with plus crises_without."
+          }
+        ],
+        "primaryKey": [
+          "consequence"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "largest-states",
+      "title": "The largest states grew from about a million people to over 500 million in 5,000 years",
+      "description": "Each dot is one estimate of a past state's population since 4000 BCE. Egypt had about 1 million people around 3000 BCE and the Roman Empire 55 to 70 million in 200 CE. Qing China had about 295 million in 1800 and the British Empire 531 million in 1938, colonies included. The scale is logarithmic: each step up is ten times more people.",
+      "resourceName": "polity-scale",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "x": {
+          "label": "Year (negative is BCE)",
+          "tickFormat": "d",
+          "domain": [
+            -4200,
+            2100
+          ]
+        },
+        "y": {
+          "label": "People (log scale)",
+          "type": "log",
+          "tickFormat": "~s",
+          "domain": [
+            50,
+            900000000
+          ],
+          "grid": true
+        },
+        "filter": [
+          {
+            "field": "measure",
+            "eq": "population"
+          },
+          {
+            "field": "year",
+            "gte": -4000
+          }
+        ],
+        "marks": [
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "midpoint",
+            "fill": "#111827",
+            "fillOpacity": 0.35,
+            "r": 3
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": -12,
+            "staticData": [
+              {
+                "year": -3000,
+                "value": 1000000,
+                "label": "Egypt"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": -14,
+            "textAnchor": "end",
+            "staticData": [
+              {
+                "year": 200,
+                "value": 62500000,
+                "label": "Rome"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": -12,
+            "textAnchor": "end",
+            "staticData": [
+              {
+                "year": 1938,
+                "value": 531000000,
+                "label": "British Empire"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "punishment-after-death",
+      "title": "Belief that wrongdoing is punished after death spread from one society in nine to four in five",
+      "description": "Share of coded societies in each period. Belief that the supernatural punishes wrongdoing was common all along (grey). Belief that the punishment comes after death (black) went from 11% in 500 BCE to 80% in 1000 CE. The early figures are thin: 9 societies in 500 BCE, 30 in 1000 CE. Ancient Egypt held the belief throughout.",
+      "resourceName": "beliefs-by-century",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "x": {
+          "label": "Year (negative is BCE)",
+          "tickFormat": "d"
+        },
+        "y": {
+          "label": "Percent of coded societies",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            100
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "any_punishment_pct",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "after_death_pct",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": 0,
+            "stroke": "#8b929d",
+            "staticData": [
+              {
+                "year": -1480,
+                "value": 95,
+                "label": "Any punishment"
+              }
+            ],
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": -14,
+            "stroke": "#111827",
+            "staticData": [
+              {
+                "year": -1000,
+                "value": 11.1,
+                "label": "After death"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "what-crises-bring",
+      "title": "Half of the crises involved civil war; one in 25 a population collapse",
+      "description": "What happened in 166 crises from 2200 BCE to the 20th century, as a percent of those where the answer is known. Civil war came with 53%, an uprising with 49% and the ruler's removal with 48%. Reforms were rare: voting rights changed in 3%, public services in 3%. Seshat chose the crises, so this is not a random sample.",
+      "resourceName": "crisis-consequences",
+      "specType": "plot",
+      "spec": {
+        "height": 560,
+        "marginLeft": 165,
+        "x": {
+          "label": "Percent of crises where known",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            62
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "pct_of_known",
+            "y": "consequence",
+            "fill": "#111827",
+            "sort": "pct_of_known"
+          },
+          {
+            "type": "text",
+            "x": "pct_of_known",
+            "y": "consequence",
+            "text": "pct_of_known",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

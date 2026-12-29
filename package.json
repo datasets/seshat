@@ -1,0 +1,1 @@
+{ "name": "seshat-build", "private": true, "type": "module", "description": "Build-only dependency; not published.", "dependencies": { "exceljs": "4.4.0" } }

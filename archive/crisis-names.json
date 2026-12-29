@@ -1,0 +1,1016 @@
+[
+ {
+  "polity_id": "us_cahokia_2",
+  "year_from": 1200,
+  "year_to": 1250,
+  "name": "Abandoment of Cahokia Mounds"
+ },
+ {
+  "polity_id": "bo_tiwanaku_2",
+  "year_from": 1000,
+  "year_to": 1150,
+  "name": "Collapse of Tiwanaku Empire"
+ },
+ {
+  "polity_id": "us_hohokam_culture",
+  "year_from": 1350,
+  "year_to": 1450,
+  "name": "Hohokam collapse"
+ },
+ {
+  "polity_id": "kh_chenla",
+  "year_from": 706,
+  "year_to": 725,
+  "name": "Chenla Dynastic Conflict"
+ },
+ {
+  "polity_id": "mx_maya_classic",
+  "year_from": 800,
+  "year_to": 900,
+  "name": "Classic Maya collapse"
+ },
+ {
+  "polity_id": "mx_basin_of_mexico_7",
+  "year_from": 500,
+  "year_to": 600,
+  "name": "Crisis at Teotihuacan"
+ },
+ {
+  "polity_id": "mx_monte_alban_5_a",
+  "year_from": 900,
+  "year_to": 1000,
+  "name": "Fragmentation of Monte Albán state"
+ },
+ {
+  "polity_id": "mx_rosario",
+  "year_from": -700,
+  "year_to": -500,
+  "name": "Increased violent conflict and social differentiation during Rosario phase"
+ },
+ {
+  "polity_id": "cn_western_han_dyn",
+  "year_from": -11,
+  "year_to": 9,
+  "name": "Rebellions and Wang Mang usurpation"
+ },
+ {
+  "polity_id": "pe_wari_emp",
+  "year_from": 640,
+  "year_to": 660,
+  "name": "Wari Crisis in the Seventh Century"
+ },
+ {
+  "polity_id": "it_roman_rep_1",
+  "year_from": -494,
+  "year_to": -287,
+  "name": "Crisis of the Orders"
+ },
+ {
+  "polity_id": "tr_east_roman_emp",
+  "year_from": 540,
+  "year_to": 554,
+  "name": "Sixth Century Crisis & Justinian Plague"
+ },
+ {
+  "polity_id": "us_antebellum",
+  "year_from": 1861,
+  "year_to": 1865,
+  "name": "American Civil War"
+ },
+ {
+  "polity_id": "gb_british_emp_1",
+  "year_from": 1830,
+  "year_to": 1848,
+  "name": "Chartist Movement"
+ },
+ {
+  "polity_id": "in_achik_2",
+  "year_from": 1867,
+  "year_to": 1872,
+  "name": "Colonial supression and control of the A'chik"
+ },
+ {
+  "polity_id": "es_spanish_emp_1",
+  "year_from": 1568,
+  "year_to": 1609,
+  "name": "Eighty Years' War and plague in Habsburg Spain"
+ },
+ {
+  "polity_id": "tr_ottoman_emp_2",
+  "year_from": 1590,
+  "year_to": 1610,
+  "name": "First Jelali rebellion"
+ },
+ {
+  "polity_id": "tr_ottoman_emp_4",
+  "year_from": 1914,
+  "year_to": 1922,
+  "name": "First World War and fall of the Ottoman Empire"
+ },
+ {
+  "polity_id": "us_late_illinois_confederation",
+  "year_from": 1718,
+  "year_to": 1778,
+  "name": "French-British colonization, attacks by Haudenosaunee, internal conflict"
+ },
+ {
+  "polity_id": "cn_hmong_1",
+  "year_from": 1725,
+  "year_to": 1873,
+  "name": "Hmong uprisings against Qing state"
+ },
+ {
+  "polity_id": "gh_akan",
+  "year_from": 1670,
+  "year_to": 1701,
+  "name": "Separatist Rebellion"
+ },
+ {
+  "polity_id": "at_habsburg_1",
+  "year_from": 1618,
+  "year_to": 1648,
+  "name": "Seventeenth Century Crisis, Thirty Years' War"
+ },
+ {
+  "polity_id": "cn_qing_dyn_2",
+  "year_from": 1911,
+  "year_to": 1912,
+  "name": "Chinese Revolution"
+ },
+ {
+  "polity_id": "cn_qin_emp",
+  "year_from": -210,
+  "year_to": -207,
+  "name": "Civil unrest and the collapse of the Empire"
+ },
+ {
+  "polity_id": "eg_old_k_2",
+  "year_from": -2150,
+  "year_to": -2150,
+  "name": "Collapse of Old Kingdom state"
+ },
+ {
+  "polity_id": "gb_tudor_stuart",
+  "year_from": 1642,
+  "year_to": 1651,
+  "name": "English Civil War"
+ },
+ {
+  "polity_id": "cn_ming_dyn",
+  "year_from": 1644,
+  "year_to": 1683,
+  "name": "Fall of the Ming Dynasty"
+ },
+ {
+  "polity_id": "cn_yuan_dyn",
+  "year_from": 1351,
+  "year_to": 1368,
+  "name": "Fall of the Yuan Dynasty"
+ },
+ {
+  "polity_id": "it_roman_k",
+  "year_from": -509,
+  "year_to": -509,
+  "name": "Foundation of the Roman Republic"
+ },
+ {
+  "polity_id": "fr_france_napoleonic",
+  "year_from": 1870,
+  "year_to": 1871,
+  "name": "Franco-Prussian War, collapse of Second French Empire, foundation of Third Republic"
+ },
+ {
+  "polity_id": "fr_bourbon_k_2",
+  "year_from": 1789,
+  "year_to": 1799,
+  "name": "French Revolution"
+ },
+ {
+  "polity_id": "at_habsburg_2",
+  "year_from": 1848,
+  "year_to": 1867,
+  "name": "Habsburg Empire Revolution"
+ },
+ {
+  "polity_id": "cz_bohemian_k_2",
+  "year_from": 1419,
+  "year_to": 1434,
+  "name": "Hussite Wars"
+ },
+ {
+  "polity_id": "jp_tokugawa_shogunate",
+  "year_from": 1866,
+  "year_to": 1868,
+  "name": "Meiji Restoration"
+ },
+ {
+  "polity_id": "mx_mexico_1",
+  "year_from": 1910,
+  "year_to": 1920,
+  "name": "Mexican Revolution"
+ },
+ {
+  "polity_id": "es_spanish_emp_2",
+  "year_from": 1810,
+  "year_to": 1821,
+  "name": "Mexican War of Independence"
+ },
+ {
+  "polity_id": "ir_qajar_dyn",
+  "year_from": 1905,
+  "year_to": 1911,
+  "name": "Persian Constitutional Revolution"
+ },
+ {
+  "polity_id": "ru_romanov_dyn_2",
+  "year_from": 1917,
+  "year_to": 1923,
+  "name": "Russian Revolution and Civil War"
+ },
+ {
+  "polity_id": "gh_ashanti_emp",
+  "year_from": 1823,
+  "year_to": 1895,
+  "name": "Series of Wars against the British (Anglo-Ashanti Wars)"
+ },
+ {
+  "polity_id": "cn_qing_dyn_2",
+  "year_from": 1850,
+  "year_to": 1864,
+  "name": "Taiping Rebellion"
+ },
+ {
+  "polity_id": "sy_umayyad_cal",
+  "year_from": 744,
+  "year_to": 750,
+  "name": "Third Fitna and fall of Umayyad Caliphate"
+ },
+ {
+  "polity_id": "ec_shuar_1",
+  "year_from": 1809,
+  "year_to": 1831,
+  "name": "Uprising and Rebellion against the Spaniards"
+ },
+ {
+  "polity_id": "at_habsburg_2",
+  "year_from": 1918,
+  "year_to": 1938,
+  "name": "World Wars, First Austrian Republic"
+ },
+ {
+  "polity_id": "cn_eastern_han_dyn",
+  "year_from": 184,
+  "year_to": 220,
+  "name": "Yellow Turban and Five Pecks of Rice rebellions"
+ },
+ {
+  "polity_id": "cn_tang_dyn_1",
+  "year_from": 755,
+  "year_to": 763,
+  "name": "An Lushan Rebellion"
+ },
+ {
+  "polity_id": "us_haudenosaunee_1",
+  "year_from": 1638,
+  "year_to": 1684,
+  "name": "Beaver Wars"
+ },
+ {
+  "polity_id": "tr_hatti_new_k",
+  "year_from": -1200,
+  "year_to": -1180,
+  "name": "Bronze Age Collapse, Hatti"
+ },
+ {
+  "polity_id": "fr_carolingian_emp_2",
+  "year_from": 840,
+  "year_to": 843,
+  "name": "Carolingian Civil War"
+ },
+ {
+  "polity_id": "ru_moskva_mongolian_period",
+  "year_from": 1425,
+  "year_to": 1450,
+  "name": "Civil war"
+ },
+ {
+  "polity_id": "us_kamehameha_k",
+  "year_from": 1782,
+  "year_to": 1791,
+  "name": "Civil War"
+ },
+ {
+  "polity_id": "it_lombard_k",
+  "year_from": 585,
+  "year_to": 590,
+  "name": "Civil War"
+ },
+ {
+  "polity_id": "cn_jin_spring_and_autumn",
+  "year_from": -546,
+  "year_to": -453,
+  "name": "Civil War"
+ },
+ {
+  "polity_id": "am_artaxiad_dyn",
+  "year_from": -20,
+  "year_to": 6,
+  "name": "Civil War and collapse"
+ },
+ {
+  "polity_id": "ir_saffarid_emp",
+  "year_from": 904,
+  "year_to": 1003,
+  "name": "Civil War and downfall of Saffarids"
+ },
+ {
+  "polity_id": "il_yisrael",
+  "year_from": -1000,
+  "year_to": -961,
+  "name": "Civil War in Israel and Judah"
+ },
+ {
+  "polity_id": "jp_yayoi",
+  "year_from": 180,
+  "year_to": 189,
+  "name": "Civil War of Wa"
+ },
+ {
+  "polity_id": "tr_roman_dominate",
+  "year_from": 306,
+  "year_to": 324,
+  "name": "Civil Wars of Tetrarchy"
+ },
+ {
+  "polity_id": "de_empire_1",
+  "year_from": 936,
+  "year_to": 1024,
+  "name": "Civil wars, dynastic conflict"
+ },
+ {
+  "polity_id": "iq_akkad_emp",
+  "year_from": -2200,
+  "year_to": -2113,
+  "name": "Collapse of Akkadian Empire"
+ },
+ {
+  "polity_id": "kh_angkor_3",
+  "year_from": 1432,
+  "year_to": 1432,
+  "name": "Collapse of Angkor"
+ },
+ {
+  "polity_id": "eg_middle_k",
+  "year_from": -1700,
+  "year_to": -1700,
+  "name": "Collapse of Middle Kingdom state"
+ },
+ {
+  "polity_id": "eg_new_k_2",
+  "year_from": -1070,
+  "year_to": -1070,
+  "name": "Collapse of New Kingdom state"
+ },
+ {
+  "polity_id": "it_western_roman_emp",
+  "year_from": 455,
+  "year_to": 476,
+  "name": "Collapse of Western Empire"
+ },
+ {
+  "polity_id": "pg_orokaiva_colonial",
+  "year_from": 1884,
+  "year_to": 1942,
+  "name": "Colonial occupation of Orokaiva lands"
+ },
+ {
+  "polity_id": "id_iban_2",
+  "year_from": 1838,
+  "year_to": 1858,
+  "name": "Colonial occupation of Sarawak by the Brooke family (\"White Rajahs\")"
+ },
+ {
+  "polity_id": "us_kamehameha_k",
+  "year_from": 1819,
+  "year_to": 1820,
+  "name": "Contact Period"
+ },
+ {
+  "polity_id": "is_icelandic_commonwealth",
+  "year_from": 1000,
+  "year_to": 1056,
+  "name": "Conversion to Christianity"
+ },
+ {
+  "polity_id": "th_rattanakosin",
+  "year_from": 1810,
+  "year_to": 1810,
+  "name": "Coup"
+ },
+ {
+  "polity_id": "mn_mongol_early",
+  "year_from": 1171,
+  "year_to": 1206,
+  "name": "Crisis in Mongolian Confederacy"
+ },
+ {
+  "polity_id": "kz_oirat",
+  "year_from": 1454,
+  "year_to": 1455,
+  "name": "Death of Esen Taishi and internal unrest"
+ },
+ {
+  "polity_id": "cn_wei_dyn_warring_states",
+  "year_from": -354,
+  "year_to": -341,
+  "name": "Decine after losses against Qi"
+ },
+ {
+  "polity_id": "eg_ayyubid_sultanate",
+  "year_from": 1193,
+  "year_to": 1260,
+  "name": "Decline and fall of Ayyubid dynasty"
+ },
+ {
+  "polity_id": "ir_buyid_confederation",
+  "year_from": 983,
+  "year_to": 1062,
+  "name": "Decline of Buyid Dynasty"
+ },
+ {
+  "polity_id": "af_greco_bactrian_k",
+  "year_from": -145,
+  "year_to": -130,
+  "name": "Decline of Greco-Bactrian Kingdom"
+ },
+ {
+  "polity_id": "tr_neo_hittite_k",
+  "year_from": -950,
+  "year_to": -900,
+  "name": "Decline of Neo-Hittites"
+ },
+ {
+  "polity_id": "ir_seljuk_sultanate",
+  "year_from": 1140,
+  "year_to": 1190,
+  "name": "Decline of Seljuq Empire"
+ },
+ {
+  "polity_id": "cn_late_shang_dyn",
+  "year_from": -1075,
+  "year_to": -1045,
+  "name": "Decline of Shang - foundation of Zhou Dynasty"
+ },
+ {
+  "polity_id": "mx_toltec",
+  "year_from": 1070,
+  "year_to": 1150,
+  "name": "Decline of Tollan"
+ },
+ {
+  "polity_id": "mn_uygur_khaganate",
+  "year_from": 779,
+  "year_to": 840,
+  "name": "Decline of Uighur Khaganate"
+ },
+ {
+  "polity_id": "mr_wagadu_3",
+  "year_from": 1050,
+  "year_to": 1203,
+  "name": "Decline of Wagadu"
+ },
+ {
+  "polity_id": "mn_xianbei",
+  "year_from": 190,
+  "year_to": 250,
+  "name": "Decline of Xianbei Confederation"
+ },
+ {
+  "polity_id": "af_kushan_emp",
+  "year_from": 225,
+  "year_to": 250,
+  "name": "Disintegration of Kushan Empire"
+ },
+ {
+  "polity_id": "ua_kievan_rus",
+  "year_from": 1236,
+  "year_to": 1242,
+  "name": "Disintegration of the Kievan Rus"
+ },
+ {
+  "polity_id": "uz_timurid_emp",
+  "year_from": 1405,
+  "year_to": 1526,
+  "name": "Disintegration of Timurid Empire"
+ },
+ {
+  "polity_id": "fr_merovingian_emp_2",
+  "year_from": 639,
+  "year_to": 687,
+  "name": "Division of Merovingian kingdom (after Clovis I)"
+ },
+ {
+  "polity_id": "mn_turk_khaganate_1",
+  "year_from": 583,
+  "year_to": 700,
+  "name": "Division of Turkic Khaganate into western and eastern halves"
+ },
+ {
+  "polity_id": "ua_skythian_k_3",
+  "year_from": -339,
+  "year_to": -200,
+  "name": "Downfall of the Scythians"
+ },
+ {
+  "polity_id": "us_hawaii_2",
+  "year_from": 1550,
+  "year_to": 1590,
+  "name": "Dynastic Crisis"
+ },
+ {
+  "polity_id": "tr_byzantine_emp_2",
+  "year_from": 1054,
+  "year_to": 1072,
+  "name": "Eleventh-century crisis in Byzantine Empire"
+ },
+ {
+  "polity_id": "gr_crete_classical",
+  "year_from": -450,
+  "year_to": -250,
+  "name": "Elite Infighting & Polity Wars"
+ },
+ {
+  "polity_id": "ml_mali_emp",
+  "year_from": 1387,
+  "year_to": 1390,
+  "name": "Elite Internal Struggles, decline of Mali's power, rise of Songhai"
+ },
+ {
+  "polity_id": "pe_wari_emp",
+  "year_from": 900,
+  "year_to": 1100,
+  "name": "End of Wari Settlements"
+ },
+ {
+  "polity_id": "fm_truk_2",
+  "year_from": 1899,
+  "year_to": 1914,
+  "name": "European Proxy Conflicts"
+ },
+ {
+  "polity_id": "th_ayutthaya",
+  "year_from": 1750,
+  "year_to": 1767,
+  "name": "Fall of Ayutthaya"
+ },
+ {
+  "polity_id": "eg_kushite",
+  "year_from": -671,
+  "year_to": -656,
+  "name": "Fall of Kushite Kingdom"
+ },
+ {
+  "polity_id": "in_mauryan_emp",
+  "year_from": -232,
+  "year_to": -187,
+  "name": "Fall of Mauryan Empire"
+ },
+ {
+  "polity_id": "tr_hatti_old_k",
+  "year_from": -1500,
+  "year_to": -1430,
+  "name": "Fall of Old Kingdom of Hatti"
+ },
+ {
+  "polity_id": "ir_achaemenid_emp",
+  "year_from": -331,
+  "year_to": -275,
+  "name": "Fall of the Achaemenid Empire, Wars of the Diadochi"
+ },
+ {
+  "polity_id": "eg_mamluk_sultanate_3",
+  "year_from": 1516,
+  "year_to": 1517,
+  "name": "Fall of the Burji dynasty"
+ },
+ {
+  "polity_id": "ir_il_khanate",
+  "year_from": 1335,
+  "year_to": 1339,
+  "name": "Fall of the Ilkhanate"
+ },
+ {
+  "polity_id": "iq_neo_assyrian_emp",
+  "year_from": -627,
+  "year_to": -608,
+  "name": "Fall of the Neo-Assyrian Empire"
+ },
+ {
+  "polity_id": "iq_parthian_emp_2",
+  "year_from": 150,
+  "year_to": 224,
+  "name": "Fall of the Parthian Empire"
+ },
+ {
+  "polity_id": "in_satavahana_emp",
+  "year_from": 225,
+  "year_to": 225,
+  "name": "Fall of the Satavahana Empire"
+ },
+ {
+  "polity_id": "cn_southern_song_dyn",
+  "year_from": 1250,
+  "year_to": 1279,
+  "name": "Fall of the Song Dynasty"
+ },
+ {
+  "polity_id": "cn_tang_dyn_2",
+  "year_from": 901,
+  "year_to": 907,
+  "name": "Fall of the Tang Dynasty"
+ },
+ {
+  "polity_id": "eg_saite",
+  "year_from": -570,
+  "year_to": -525,
+  "name": "Fall of Twenty-sixth Dynasty"
+ },
+ {
+  "polity_id": "tn_fatimid_cal",
+  "year_from": 1060,
+  "year_to": 1072,
+  "name": "Fatimid Civil War"
+ },
+ {
+  "polity_id": "jp_azuchi_momoyama",
+  "year_from": 1598,
+  "year_to": 1603,
+  "name": "Foundation of Tokugawa Shogunate"
+ },
+ {
+  "polity_id": "fr_carolingian_emp_2",
+  "year_from": 877,
+  "year_to": 888,
+  "name": "Fragmentation of Carolingian Rule"
+ },
+ {
+  "polity_id": "uz_chagatai_khanate",
+  "year_from": 1325,
+  "year_to": 1361,
+  "name": "Fragmentation of Chagatai Khanate"
+ },
+ {
+  "polity_id": "in_delhi_sultanate",
+  "year_from": 1523,
+  "year_to": 1523,
+  "name": "Fragmentation of Delhi Sultanate in fifteenth century, conquest by Mughal emperors in 1522. "
+ },
+ {
+  "polity_id": "cn_eastern_zhou_warring_states",
+  "year_from": -403,
+  "year_to": -256,
+  "name": "Fragmentation of Eastern Zhou (Warring States)"
+ },
+ {
+  "polity_id": "ye_qasimid_dyn",
+  "year_from": 1728,
+  "year_to": 1805,
+  "name": "Fragmentation of Qasimid state"
+ },
+ {
+  "polity_id": "in_mughal_emp",
+  "year_from": 1748,
+  "year_to": 1803,
+  "name": "Fragmentation of the Mughal Empire"
+ },
+ {
+  "polity_id": "fr_valois_k_2",
+  "year_from": 1562,
+  "year_to": 1598,
+  "name": "French Wars of Religion"
+ },
+ {
+  "polity_id": "jp_kamakura",
+  "year_from": 1331,
+  "year_to": 1333,
+  "name": "Genkō Civil War, fall of Kamakura"
+ },
+ {
+  "polity_id": "cn_northern_song_dyn",
+  "year_from": 1060,
+  "year_to": 1085,
+  "name": "Government conflict and Wang An-shi reforms"
+ },
+ {
+  "polity_id": "ru_golden_horde",
+  "year_from": 1359,
+  "year_to": 1381,
+  "name": "Great Troubles"
+ },
+ {
+  "polity_id": "il_judea",
+  "year_from": -67,
+  "year_to": -63,
+  "name": "Hasmonean Civil Wars"
+ },
+ {
+  "polity_id": "id_medang_k",
+  "year_from": 772,
+  "year_to": 778,
+  "name": "Hindu-Buddhist Struggles"
+ },
+ {
+  "polity_id": "fr_valois_k_1",
+  "year_from": 1337,
+  "year_to": 1453,
+  "name": "Hundred Years' War"
+ },
+ {
+  "polity_id": "pe_inca_emp",
+  "year_from": 1528,
+  "year_to": 1570,
+  "name": "Inca decline and civil war"
+ },
+ {
+  "polity_id": "pe_inca_emp",
+  "year_from": 1470,
+  "year_to": 1500,
+  "name": "Inca succession crisis'"
+ },
+ {
+  "polity_id": "hu_hun_k",
+  "year_from": 453,
+  "year_to": 469,
+  "name": "Internal Power Struggles and end of the Hun Empire"
+ },
+ {
+  "polity_id": "us_haudenosaunee_2",
+  "year_from": 1794,
+  "year_to": 1794,
+  "name": "Iroquois Civil War"
+ },
+ {
+  "polity_id": "jp_kamakura",
+  "year_from": 1221,
+  "year_to": 1232,
+  "name": "Jōkyū Civil War"
+ },
+ {
+  "polity_id": "lb_phoenician_emp",
+  "year_from": -1200,
+  "year_to": -1150,
+  "name": "Late Bronze Age Collapse"
+ },
+ {
+  "polity_id": "cn_western_zhou_dyn",
+  "year_from": -844,
+  "year_to": -840,
+  "name": "Military and Popular Uprisings"
+ },
+ {
+  "polity_id": "gr_crete_hellenistic",
+  "year_from": -74,
+  "year_to": -63,
+  "name": "Mithridatic Wars"
+ },
+ {
+  "polity_id": "eg_mamluk_sultanate_1",
+  "year_from": 1280,
+  "year_to": 1322,
+  "name": "Mongol invasions and rebellions in Mamluk Egypt"
+ },
+ {
+  "polity_id": "ir_sassanid_emp_2",
+  "year_from": 633,
+  "year_to": 654,
+  "name": "Muslim conquest of the Sasanian Empire"
+ },
+ {
+  "polity_id": "mn_khitan_1",
+  "year_from": 1065,
+  "year_to": 1105,
+  "name": "Natural Disasters"
+ },
+ {
+  "polity_id": "gb_anglo_saxon_2",
+  "year_from": 1065,
+  "year_to": 1065,
+  "name": "Norman Invasion and Conquest"
+ },
+ {
+  "polity_id": "is_icelandic_commonwealth",
+  "year_from": 1261,
+  "year_to": 1262,
+  "name": "Norweigan Conquest of Iceland and the end of the Commonwealth"
+ },
+ {
+  "polity_id": "us_hawaii_k",
+  "year_from": 1887,
+  "year_to": 1898,
+  "name": "Overthrow of Kingdom of Hawai'i"
+ },
+ {
+  "polity_id": "mn_rouran_khaganate",
+  "year_from": 551,
+  "year_to": 551,
+  "name": "Overthrow of Rouran Khaganate by Turkic peoples"
+ },
+ {
+  "polity_id": "ml_mali_emp",
+  "year_from": 1270,
+  "year_to": 1275,
+  "name": "Palace Intrigue"
+ },
+ {
+  "polity_id": "lb_phoenician_emp",
+  "year_from": -1140,
+  "year_to": -1030,
+  "name": "Phoenecian Cities Conflicts"
+ },
+ {
+  "polity_id": "eg_mamluk_sultanate_2",
+  "year_from": 1348,
+  "year_to": 1412,
+  "name": "Plague to Assassination of Sultan Faraj i"
+ },
+ {
+  "polity_id": "us_united_states_of_america_reconstruction",
+  "year_from": 1890,
+  "year_to": 1935,
+  "name": "Progressive Era"
+ },
+ {
+  "polity_id": "jp_heian",
+  "year_from": 1156,
+  "year_to": 1185,
+  "name": "Rebellion and Civil War"
+ },
+ {
+  "polity_id": "cn_northern_wei_dyn",
+  "year_from": 523,
+  "year_to": 535,
+  "name": "Rebellions and Civil War"
+ },
+ {
+  "polity_id": "cn_sui_dyn",
+  "year_from": 604,
+  "year_to": 618,
+  "name": "Rebellions and Revolts"
+ },
+ {
+  "polity_id": "jp_asuka",
+  "year_from": 538,
+  "year_to": 668,
+  "name": "Reform Period"
+ },
+ {
+  "polity_id": "at_habsburg_2",
+  "year_from": 1740,
+  "year_to": 1780,
+  "name": "Reforms of Marie Theresa"
+ },
+ {
+  "polity_id": "ru_romanov_dyn_2",
+  "year_from": 1856,
+  "year_to": 1864,
+  "name": "Reforms of Tsar Alexander II"
+ },
+ {
+  "polity_id": "cn_western_jin_dyn",
+  "year_from": 291,
+  "year_to": 306,
+  "name": "Revolts of the Imperial Princes"
+ },
+ {
+  "polity_id": "tr_byzantine_emp_1",
+  "year_from": 865,
+  "year_to": 866,
+  "name": "Rise of Macedonian Emperors"
+ },
+ {
+  "polity_id": "eg_ptolemaic_k_2",
+  "year_from": -30,
+  "year_to": -30,
+  "name": "Roman conquest of Egypt"
+ },
+ {
+  "polity_id": "it_roman_rep_3",
+  "year_from": -44,
+  "year_to": -31,
+  "name": "Rome's transition from republic to empire"
+ },
+ {
+  "polity_id": "ir_seleucid_emp",
+  "year_from": -157,
+  "year_to": -63,
+  "name": "Seleucid Dynastic Wars"
+ },
+ {
+  "polity_id": "cn_western_han_dyn",
+  "year_from": -111,
+  "year_to": -102,
+  "name": "Series of Uprising, Revolts and Invasions"
+ },
+ {
+  "polity_id": "tr_ottoman_emp_2",
+  "year_from": 1640,
+  "year_to": 1656,
+  "name": "Seventeenth Century Crisis"
+ },
+ {
+  "polity_id": "us_chaco_2",
+  "year_from": 1140,
+  "year_to": 1300,
+  "name": "Site abandonment, internal conflict, increasing inequality"
+ },
+ {
+  "polity_id": "ir_safavid_emp",
+  "year_from": 1524,
+  "year_to": 1589,
+  "name": "Sixteenth-century crisis in the Safavid Empire"
+ },
+ {
+  "polity_id": "ru_sakha_late",
+  "year_from": 1650,
+  "year_to": 1650,
+  "name": "Smallpox Epidemic"
+ },
+ {
+  "polity_id": "mx_aztec_emp",
+  "year_from": 1519,
+  "year_to": 1521,
+  "name": "Spanish conquest of the Aztec Empire"
+ },
+ {
+  "polity_id": "ma_alawi_dyn_1",
+  "year_from": 1727,
+  "year_to": 1757,
+  "name": "Succession Crisis"
+ },
+ {
+  "polity_id": "ml_songhai_2",
+  "year_from": 1528,
+  "year_to": 1537,
+  "name": "Succession Crisis"
+ },
+ {
+  "polity_id": "tm_khwarezmid_emp",
+  "year_from": 1200,
+  "year_to": 1200,
+  "name": "Tekish dies"
+ },
+ {
+  "polity_id": "it_roman_principate",
+  "year_from": 235,
+  "year_to": 284,
+  "name": "Third Century Crisis"
+ },
+ {
+  "polity_id": "ru_moskva_rurik_dyn",
+  "year_from": 1598,
+  "year_to": 1613,
+  "name": "Time of Troubles"
+ },
+ {
+  "polity_id": "jp_ashikaga",
+  "year_from": 1467,
+  "year_to": 1467,
+  "name": "Transition to Sengoku period"
+ },
+ {
+  "polity_id": "no_norway_k_2",
+  "year_from": 1363,
+  "year_to": 1388,
+  "name": "Unions and Disunities"
+ },
+ {
+  "polity_id": "cn_later_great_jin",
+  "year_from": 1153,
+  "year_to": 1214,
+  "name": "Unrest & flooding"
+ },
+ {
+  "polity_id": "id_medang_k",
+  "year_from": 990,
+  "year_to": 1019,
+  "name": "Unrest and Collapse of Medang"
+ },
+ {
+  "polity_id": "gb_england_plantagenet",
+  "year_from": 1455,
+  "year_to": 1487,
+  "name": "Wars of the Roses"
+ },
+ {
+  "polity_id": "de_empire_2",
+  "year_from": 1198,
+  "year_to": 1215,
+  "name": "German throne dispute"
+ },
+ {
+  "polity_id": "de_empire_2",
+  "year_from": 1254,
+  "year_to": 1273,
+  "name": "Great Interregnum"
+ }
+]

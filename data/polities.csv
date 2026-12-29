@@ -1,0 +1,627 @@
+polity_id,name,region,home_area,start_year,end_year,variables_coded,seshat_number
+jp_jomon_1,Japan - Incipient Jomon,Northeast Asia,Kansai,-13600,-9200,101,138
+tr_konya_enl,Konya Plain - Early Neolithic,Anatolia-Caucasus,Konya Plain,-9600,-7000,101,155
+jp_jomon_2,Japan - Initial Jomon,Northeast Asia,Kansai,-9200,-5300,102,139
+iq_so_mesopotamia_nl,Southern Mesopotamia Neolithic,Mesopotamia,Southern Mesopotamia,-9000,-5501,52,472
+ir_susiana_pre_ceramic,Pre-Ceramic Period,Iran,Susiana,-7800,-7200,110,485
+pk_kachi_enl,Kachi Plain - Aceramic Neolithic,Pakistan,Kachi Plain,-7500,-5500,118,117
+ir_susiana_formative,Formative Period,Iran,Susiana,-7200,-7000,110,486
+cn_peiligang,Peiligang,North China,Middle Yellow River Valley,-7000,-5001,52,543
+gr_crete_nl,Neolithic Crete,Southeastern Europe,Crete,-7000,-3000,97,59
+in_ganga_nl,Neolithic Middle Ganga,North India,Middle Ganga,-7000,-3001,50,414
+ir_susiana_archaic,Susiana - Muhammad Jaffar,Iran,Susiana,-7000,-6000,106,487
+tr_konya_mnl,Konya Plain - Ceramic Neolithic,Anatolia-Caucasus,Konya Plain,-7000,-6600,105,156
+tr_konya_lnl,Konya Plain - Late Neolithic,Anatolia-Caucasus,Konya Plain,-6600,-6000,107,157
+ir_susiana_a,Susiana A,Iran,Susiana,-6000,-5700,99,488
+mx_basin_of_mexico_1,Archaic Basin of Mexico,Mexico,Basin of Mexico,-6000,-2001,76,6
+tr_konya_eca,Konya Plain - Early Chalcolithic,Anatolia-Caucasus,Konya Plain,-6000,-5500,110,158
+ir_susiana_b,Susiana B,Iran,Susiana,-5700,-5100,108,489
+iq_ubaid,Ubaid,Mesopotamia,Southern Mesopotamia,-5500,-4000,116,473
+pk_kachi_lnl,Kachi Plain - Ceramic Neolithic,Pakistan,Kachi Plain,-5500,-4000,118,118
+tr_konya_lca,Konya Plain - Late Chalcolithic,Anatolia-Caucasus,Konya Plain,-5500,-3000,117,159
+jp_jomon_3,Japan - Early Jomon,Northeast Asia,Kansai,-5300,-3500,105,140
+ir_susiana_ubaid_1,Susiana - Early Ubaid,Iran,Susiana,-5100,-4700,98,490
+cn_yangshao,Yangshao,North China,Middle Yellow River Valley,-5000,-3000,115,419
+ir_susiana_ubaid_2,Susiana - Late Ubaid,Iran,Susiana,-4700,-4300,94,491
+eg_badarian,Badarian,Northeast Africa,Upper Egypt,-4400,-3800,113,510
+ir_susa_1,Susa I,Iran,Susiana,-4300,-3800,100,492
+iq_uruk,Uruk,Mesopotamia,Southern Mesopotamia,-4000,-2900,115,474
+pk_kachi_ca,Kachi Plain - Chalcolithic,Pakistan,Kachi Plain,-4000,-3200,118,119
+eg_naqada_1,Naqada I,Northeast Africa,Upper Egypt,-3800,-3550,117,511
+ir_susa_2,Susa II,Iran,Susiana,-3800,-3100,95,493
+it_latium_ca,Latium - Copper Age,Southern Europe,Latium,-3600,-1800,97,178
+eg_naqada_2,Naqada II,Northeast Africa,Upper Egypt,-3550,-3300,118,512
+jp_jomon_4,Japan - Middle Jomon,Northeast Asia,Kansai,-3500,-2500,104,141
+tj_sarasm,Sarazm,Turkestan,Sogdiana,-3500,-2000,103,462
+ye_yemen_lnl,Neolithic Yemen,Arabia,Yemeni Coastal Plain,-3500,-1201,52,536
+eg_naqada_3,Egypt - Dynasty 0,Northeast Africa,Upper Egypt,-3300,-3100,117,513
+fr_beaker_eba,Beaker Culture,Western Europe,Paris Basin,-3200,-2000,117,447
+pk_kachi_pre_urban,Kachi Plain - Pre-Urban Period,Pakistan,Kachi Plain,-3200,-2500,120,120
+eg_dynasty_1,Egypt - Dynasty I,Northeast Africa,Upper Egypt,-3100,-2900,116,514
+ir_susa_3,Susa III,Iran,Susiana,-3100,-2675,91,494
+cn_longshan,Longshan,North China,Middle Yellow River Valley,-3000,-1900,98,420
+gr_crete_pre_palace,Prepalatial Crete,Southeastern Europe,Crete,-3000,-1900,112,60
+in_ganga_ca,Chalcolithic Middle Ganga,North India,Middle Ganga,-3000,-601,32,415
+pa_monagrillo,Monagrillo,Caribbean,,-3000,-1300,28,52
+tr_konya_eba,Konya Plain - Early Bronze Age,Anatolia-Caucasus,Konya Plain,-3000,-2000,102,160
+eg_dynasty_2,Egypt - Dynasty II,Northeast Africa,Upper Egypt,-2900,-2687,115,515
+iq_early_dynastic,Early Dynastic,Mesopotamia,Southern Mesopotamia,-2900,-2500,100,475
+in_deccan_nl,Deccan - Neolithic,Southern India,Deccan,-2700,-1200,109,85
+ir_elam_1,Elam - Awan Dynasty I,Iran,Susiana,-2675,-2100,93,495
+eg_old_k_1,Egypt - Classic Old Kingdom,Northeast Africa,Upper Egypt,-2650,-2350,137,516
+jp_jomon_5,Japan - Late Jomon,Northeast Asia,Kansai,-2500,-1200,104,142
+pk_kachi_urban_1,Kachi Plain - Urban Period I,Pakistan,Kachi Plain,-2500,-2100,113,121
+eg_old_k_2,Egypt - Late Old Kingdom,Northeast Africa,Upper Egypt,-2350,-2150,120,517
+iq_akkad_emp,Akkadian Empire,Mesopotamia,Southern Mesopotamia,-2270,-2083,114,476
+fr_atlantic_complex,Atlantic Complex,Western Europe,Paris Basin,-2200,-1000,118,448
+eg_regions,Egypt - Period of the Regions,Northeast Africa,Upper Egypt,-2150,-2016,117,518
+iq_ur_dyn_3,Ur - Dynasty III,Mesopotamia,Southern Mesopotamia,-2112,-2004,103,477
+pk_kachi_urban_2,Kachi Plain - Urban Period II,Pakistan,Kachi Plain,-2100,-1800,115,122
+ir_elam_2,Elam - Shimashki Period,Iran,Susiana,-2028,-1940,101,496
+eg_middle_k,Egypt - Middle Kingdom,Northeast Africa,Upper Egypt,-2016,-1700,119,519
+iq_isin_larsa,Isin-Larsa,Mesopotamia,Southern Mesopotamia,-2004,-1763,95,478
+il_canaan,Canaan,Levant,Galilee,-2000,-1175,120,103
+iq_babylonia_1,Amorite Babylonia,Mesopotamia,Southern Mesopotamia,-2000,-1600,65,479
+mx_basin_of_mexico_2,Initial Formative Basin of Mexico,Mexico,Basin of Mexico,-2000,-1201,79,7
+tr_central_anatolia_mba,Middle Bronze Age in Central Anatolia,Anatolia-Caucasus,Konya Plain,-2000,-1700,107,161
+gr_crete_old_palace,Old Palace Crete,Southeastern Europe,Crete,-1900,-1700,94,61
+ir_elam_3,Elam - Early Sukkalmah,Iran,Susiana,-1900,-1701,105,497
+cn_erlitou,Erlitou,North China,Middle Yellow River Valley,-1850,-1600,111,421
+it_latium_ba,Latium - Bronze Age,Southern Europe,Latium,-1800,-900,109,179
+kz_andronovo,Andronovo,Turkestan,Sogdiana,-1800,-1200,100,463
+pk_kachi_post_urban,Kachi Plain - Post-Urban Period,Pakistan,Kachi Plain,-1800,-1300,113,123
+eg_thebes_hyksos,Egypt - Thebes-Hyksos Period,Northeast Africa,Upper Egypt,-1720,-1567,116,520
+gr_crete_new_palace,New Palace Crete,Southeastern Europe,Crete,-1700,-1450,96,62
+ir_elam_4,Elam - Late Sukkalmah,Iran,Susiana,-1700,-1500,95,498
+cn_erligang,Erligang,North China,Middle Yellow River Valley,-1650,-1250,113,422
+tr_hatti_old_k,Hatti - Old Kingdom,Anatolia-Caucasus,Konya Plain,-1650,-1500,118,162
+iq_babylonia_2,Kassite Babylonia,Mesopotamia,Southern Mesopotamia,-1595,-1150,77,342
+eg_new_k_1,Egypt - New Kingdom Thutmosid Period,Northeast Africa,Upper Egypt,-1550,-1293,122,198
+ir_elam_5,Elam - Kidinuid Period,Iran,Susiana,-1500,-1400,101,499
+ni_nok_1,Middle and Late Nok,West Africa,,-1500,-901,62,612
+tr_konya_lba,Konya Plain - Late Bronze Age II,Anatolia-Caucasus,Konya Plain,-1500,-1400,116,163
+gr_crete_mono_palace,Monopalatial Crete,Southeastern Europe,Crete,-1450,-1300,101,63
+mn_hunnu_early,Early Xiongnu,Mongolia,Orkhon Valley,-1400,-300,111,437
+mx_tierras_largas,Oaxaca - Tierras Largas,Mexico,Valley of Oaxaca,-1400,-1150,108,522
+tr_hatti_new_k,Hatti - New Kingdom,Anatolia-Caucasus,Konya Plain,-1400,-1180,122,164
+uz_koktepe_1,Koktepe I,Turkestan,Sogdiana,-1400,-1000,100,464
+ir_elam_6,Elam - Igihalkid Period,Iran,Susiana,-1399,-1200,100,500
+gr_crete_post_palace_1,Postpalatial Crete,Southeastern Europe,Crete,-1300,-1200,99,64
+pa_la_mula_sarigua,La Mula-Sarigua,Caribbean,,-1300,200,27,53
+pk_kachi_proto_historic,Kachi Plain - Proto-Historic Period,Pakistan,Kachi Plain,-1300,-500,97,124
+eg_new_k_2,Egypt - New Kingdom Ramesside Period,Northeast Africa,Upper Egypt,-1293,-1070,120,199
+cn_late_shang_dyn,Late Shang,North China,Middle Yellow River Valley,-1250,-1045,118,243
+gr_crete_post_palace_2,Final Postpalatial Crete,Southeastern Europe,Crete,-1200,-1000,88,65
+in_deccan_ia,Deccan - Iron Age,Southern India,Deccan,-1200,-300,110,86
+jp_jomon_6,Japan - Final Jomon,Northeast Asia,Kansai,-1200,-300,102,143
+kh_cambodia_ba,Bronze Age Cambodia,Mainland Southeast Asia,Cambodian Basin,-1200,-501,52,35
+lb_phoenician_emp,Phoenician Empire,Levant,Galilee,-1200,-332,122,104
+mx_basin_of_mexico_3,Early Formative Basin of Mexico,Mexico,Basin of Mexico,-1200,-801,95,8
+ye_yemen_lba,Yemen - Late Bronze Age,Arabia,Yemeni Coastal Plain,-1200,-801,50,537
+ir_elam_7,Elam - Shutrukid Period,Iran,Susiana,-1199,-1100,101,501
+tr_neo_hittite_k,Neo-Hittite Kingdoms,Anatolia-Caucasus,Konya Plain,-1180,-900,96,165
+iq_isin_dynasty2,Second Dynasty of Isin,Mesopotamia,Southern Mesopotamia,-1153,-1027,90,480
+mx_san_jose,Oaxaca - San Jose,Mexico,Valley of Oaxaca,-1150,-700,104,523
+cn_western_zhou_dyn,Western Zhou,North China,Middle Yellow River Valley,-1122,-771,119,244
+ir_elam_8,Elam - Crisis Period,Iran,Susiana,-1100,-900,80,502
+eg_thebes_libyan,Egypt - Thebes-Libyan Period,Northeast Africa,Upper Egypt,-1069,-747,121,200
+il_yisrael,Yisrael,Levant,Galilee,-1030,-722,110,105
+iq_bazi_dyn,Bazi Dynasty,Mesopotamia,Southern Mesopotamia,-1005,-986,91,481
+fr_hallstatt_a_b1,Hallstatt A-B1,Western Europe,Paris Basin,-1000,-900,120,449
+gr_crete_geometric,Geometric Crete,Southeastern Europe,Crete,-1000,-710,102,66
+it_latium_ia,Latium - Iron Age,Southern Europe,Latium,-1000,-580,107,180
+uz_khwarasm_1,Ancient Khwarazm,Turkestan,Sogdiana,-1000,-521,94,465
+iq_dynasty_e,Dynasty of E,Mesopotamia,Southern Mesopotamia,-979,-732,90,482
+iq_neo_assyrian_emp,Neo-Assyrian Empire,Mesopotamia,Southern Mesopotamia,-911,-612,106,106
+fr_hallstatt_b2_3,Hallstatt B2-3,Western Europe,Paris Basin,-900,-700,116,450
+ir_neo_elam_1,Elam I,Iran,Susiana,-900,-744,85,503
+ni_nok_2,Middle and Late Nok,West Africa,,-900,0,62,615
+tr_phrygian_k,Phrygian Kingdom,Anatolia-Caucasus,Konya Plain,-900,-695,98,166
+tr_tabal_k,Tabal Kingdoms,Anatolia-Caucasus,Konya Plain,-900,-730,88,167
+mx_basin_of_mexico_4,Middle Formative Basin of Mexico,Mexico,Basin of Mexico,-800,-401,94,9
+ye_sabaean_commonwealth,Sabaean Commonwealth,Arabia,Yemeni Coastal Plain,-800,-451,64,538
+cn_jin_spring_and_autumn,Jin,North China,Middle Yellow River Valley,-780,-404,115,245
+uz_koktepe_2,Koktepe II,Turkestan,Sogdiana,-750,-550,101,466
+eg_kushite,Egypt - Kushite Period,Northeast Africa,Upper Egypt,-747,-656,124,521
+ir_neo_elam_2,Elam II,Iran,Susiana,-743,-647,105,504
+cn_chu_dyn_spring_autumn,Chu Kingdom - Spring and Autumn Period,South China,,-740,-489,58,246
+it_roman_k,Roman Kingdom,Southern Europe,Latium,-716,-509,116,181
+ir_median_emp,Median Persian Empire,Iran,,-715,-550,14,345
+gr_crete_archaic,Archaic Crete,Southeastern Europe,Crete,-710,-500,118,67
+fr_hallstatt_c,Hallstatt C,Western Europe,Paris Basin,-700,-600,119,451
+mx_rosario,Oaxaca - Rosario,Mexico,Valley of Oaxaca,-700,-500,110,524
+tr_lydia_k,Kingdom of Lydia,Anatolia-Caucasus,Konya Plain,-670,-546,105,168
+eg_saite,Egypt - Saite Period,Northeast Africa,Upper Egypt,-664,-525,122,203
+iq_neo_babylonian_emp,Neo-Babylonian Empire,Mesopotamia,Southern Mesopotamia,-626,-539,86,346
+ir_neo_elam_3,Elam III,Iran,Susiana,-612,-539,87,505
+fr_hallstatt_d,Hallstatt D,Western Europe,Paris Basin,-600,-475,119,452
+in_mahajanapada,Mahajanapada era,North India,Middle Ganga,-600,-324,86,384
+us_woodland_1,Cahokia - Early Woodland,Mississippi Basin,Cahokia,-600,-150,109,22
+cn_wu_confederacy,Wu Confederacy,South China,,-585,-477,2,247
+ir_achaemenid_emp,Achaemenid Empire,Iran,Susiana,-550,-331,114,107
+cn_yue_dyn,Yue Kingdom,South China,,-510,-334,4,248
+it_roman_rep_1,Early Roman Republic,Southern Europe,Latium,-509,-264,125,182
+gr_crete_classical,Classical Crete,Southeastern Europe,Crete,-500,-323,114,68
+kh_cambodia_ia,Iron Age Cambodia,Mainland Southeast Asia,Cambodian Basin,-500,224,51,36
+mx_monte_alban_1_early,Early Monte Alban I,Mexico,Valley of Oaxaca,-500,-300,118,525
+pe_cuzco_1,Cuzco - Late Formative,Andes,Cuzco,-500,200,118,77
+cn_chu_k_warring_states,Chu Kingdom - Warring States Period,South China,Middle Yellow River Valley,-488,-223,44,249
+cn_eastern_zhou_warring_states,Eastern Zhou,North China,,-475,-256,53,423
+fr_la_tene_a_b1,La Tene A-B1,Western Europe,Paris Basin,-475,-325,117,453
+ye_qatabanian_commonwealth,Qatabanian Commonwealth,Arabia,Yemeni Coastal Plain,-450,-111,85,539
+cn_wei_dyn_warring_states,Early Wei Dynasty,North China,Middle Yellow River Valley,-445,-225,111,424
+ua_skythian_k_3,Third Scythian Kingdom,Eastern Europe,,-429,-225,55,271
+eg_inter_occupation,Egypt - Inter-Occupation Period,Northeast Africa,Upper Egypt,-404,-342,121,205
+id_buni,Java - Buni Culture,Maritime Southeast Asia,Central Java,-400,500,49,46
+mx_basin_of_mexico_5,Late Formative Basin of Mexico,Mexico,Basin of Mexico,-400,-101,113,10
+cn_qin_emp,Qin Empire,North China,,-338,-207,76,250
+cn_viet_baiyu_k,Viet Baiyu Kingdom,Mainland Southeast Asia,,-332,-109,18,375
+gr_macedonian_emp,Macedonian Empire,Southeastern Europe,,-330,-312,49,506
+tr_cappadocia_2,Late Cappadocia,Anatolia-Caucasus,Konya Plain,-330,16,86,170
+fr_la_tene_b2_c1,La Tene B2-C1,Western Europe,Paris Basin,-325,-175,118,454
+in_mauryan_emp,Magadha - Maurya Empire,North India,Middle Ganga,-324,-187,117,87
+gr_crete_hellenistic,Hellenistic Crete,Southeastern Europe,Crete,-323,-69,111,69
+tr_lysimachus_k,Lysimachus Kingdom,Anatolia-Caucasus,Konya Plain,-323,-281,106,169
+ir_seleucid_emp,Seleucid Empire,Iran,Southern Mesopotamia,-312,-63,124,108
+eg_ptolemaic_k_1,Ptolemaic Kingdom I,Northeast Africa,Upper Egypt,-305,-217,127,109
+in_cholas_1,Early Cholas,Southern India,,-300,300,38,698
+in_pandya_emp_1,Early Pandyas,Southern India,,-300,300,40,700
+jp_yayoi,Kansai - Yayoi Period,Northeast Asia,Kansai,-300,250,119,144
+mx_monte_alban_1_late,Monte Alban Late I,Mexico,Valley of Oaxaca,-300,-100,120,526
+ni_proto_yoruboid,Proto-Yoruboid,West Africa,,-300,300,37,664
+sl_anuradhapura_1,Anurādhapura I,Sri Lanka,,-300,70,34,633
+tr_pergamon_k,Pergamon Kingdom,Anatolia-Caucasus,,-282,-133,11,349
+it_roman_rep_2,Middle Roman Republic,Southern Europe,Latium,-264,-133,124,183
+af_greco_bactrian_k,Greco-Bactrian Kingdom,Afghanistan,Sogdiana,-256,-125,125,350
+ml_jenne_jeno_1,Jenne-jeno I,West Africa,Niger Inland Delta,-250,49,122,427
+ir_parthian_emp_1,Parthian Empire I,Iran,Susiana,-247,40,123,125
+dz_numidia,Numidia,Maghreb,,-220,-46,59,206
+eg_ptolemaic_k_2,Ptolemaic Kingdom II,Northeast Africa,Upper Egypt,-217,-30,125,207
+mn_hunnu_emp,Xiongnu Imperial Confederation,Mongolia,Orkhon Valley,-209,-60,120,272
+in_post_mauryan_k,Post-Mauryan Kingdoms,Southern India,Deccan,-205,-101,67,88
+cn_western_han_dyn,Western Han Empire,North China,Middle Yellow River Valley,-202,9,121,251
+am_artaxiad_dyn,Armenian Kingdom,Anatolia-Caucasus,,-188,6,34,351
+in_sunga_emp,Magadha - Sunga Empire,North India,Middle Ganga,-187,-65,71,385
+pk_indo_greek_k,Indo-Greek Kingdom,Pakistan,Kachi Plain,-180,-10,103,126
+fr_la_tene_c2_d,La Tene C2-D,Western Europe,Paris Basin,-175,-27,119,455
+us_woodland_2,Cahokia - Middle Woodland,Mississippi Basin,Cahokia,-150,300,109,23
+uz_kangju,Kangju,Turkestan,,-150,350,61,273
+et_aksum_emp_1,Axum I,East Africa,Yemeni Coastal Plain,-149,349,76,208
+il_judea,Yehuda,Levant,Galilee,-141,-63,111,110
+it_roman_rep_3,Late Roman Republic,Southern Europe,Latium,-133,-31,124,184
+af_tocharian,Tocharians,Afghanistan,Sogdiana,-129,29,103,467
+ma_mauretania,Mauretania,Sahel,,-125,44,51,209
+ye_saba_k,Kingdom of Saba and Dhu Raydan,Arabia,Yemeni Coastal Plain,-110,149,47,540
+in_satavahana_emp,Satavahana Empire,Southern India,Deccan,-100,200,113,89
+mx_basin_of_mexico_6,Terminal Formative Basin of Mexico,Mexico,Basin of Mexico,-100,99,111,11
+mx_monte_alban_2,Monte Alban II,Mexico,Valley of Oaxaca,-100,200,119,527
+in_ayodhya_k,Kingdom of Ayodhya,North India,Middle Ganga,-64,34,67,416
+mn_hunnu_late,Late Xiongnu,Mongolia,Orkhon Valley,-60,100,118,274
+it_roman_principate,Roman Empire - Principate,Southern Europe,Latium,-31,284,125,70
+cn_eastern_han_dyn,Eastern Han Empire,North China,Middle Yellow River Valley,25,220,122,253
+ir_elymais_2,Elymais II,Iran,Susiana,25,215,92,507
+af_kushan_emp,Kushan Empire,Afghanistan,Sogdiana,35,319,112,127
+iq_parthian_emp_2,Parthian Empire II,Iran,Southern Mesopotamia,41,226,124,483
+ml_jenne_jeno_2,Jenne-jeno II,West Africa,Niger Inland Delta,50,399,118,428
+sl_anuradhapura_2,Anurādhapura II,Sri Lanka,,70,428,35,635
+bf_west_burkina_faso_yellow_5,West Burkina Faso Yellow I,West Africa,,100,500,47,613
+mn_xianbei,Xianbei Confederation,Mongolia,Orkhon Valley,100,250,121,438
+mx_basin_of_mexico_7,Classic Basin of Mexico,Mexico,Basin of Mexico,100,649,58,12
+in_kalabhra_dyn,Kalabhra Dynasty,Southern India,,200,600,30,703
+mx_monte_alban_3_a,Monte Alban III,Mexico,Valley of Oaxaca,200,500,123,528
+pa_cocle_1,Early Greater Coclé,Caribbean,,200,700,30,54
+pe_cuzco_2,Cuzco - Early Intermediate I,Andes,Cuzco,200,499,117,78
+tz_east_africa_ia_1,Early East Africa Iron Age,East Africa,,200,499,18,715
+ir_sassanid_emp_1,Sasanid Empire I,Iran,Susiana,205,487,126,128
+cn_wei_k,Wei Kingdom,North China,,220,265,20,547
+kh_funan_1,Funan I,Mainland Southeast Asia,Cambodian Basin,225,540,122,37
+co_neguanje,Neguanje,Caribbean,North Colombia,250,1050,104,435
+gt_tikal_early_classic,Early Classic Tikal,Mexico,,250,554,2,590
+jp_kofun,Kansai - Kofun Period,Northeast Asia,Kansai,250,537,114,145
+mr_wagadu_1,Early Wagadu Empire,West Africa,,250,700,15,429
+in_vakataka_k,Vakataka Kingdom,Southern India,Deccan,255,550,103,90
+cn_western_jin_dyn,Western Jin,North China,Middle Yellow River Valley,265,317,111,254
+ye_himyar_1,Himyar I,Arabia,Yemeni Coastal Plain,270,340,104,353
+tr_roman_dominate,Roman Empire - Dominate,Anatolia-Caucasus,Konya Plain,285,394,124,71
+cn_tuyuhun,Tuyuhun,Mongolia,,300,663,19,276
+in_pallava_emp_2,Late Pallava Empire,Southern India,,300,890,46,702
+kz_chionite,Chionites,Turkestan,,300,388,1,277
+mn_rouran_khaganate,Rouran Khaganate,Mongolia,Orkhon Valley,300,555,121,278
+us_hohokam_culture,Hohokam Culture,Western North America,,300,1500,73,561
+us_woodland_3,Cahokia - Late Woodland I,Mississippi Basin,Cahokia,300,450,109,24
+ni_proto_yoruba,Proto-Yoruba,West Africa,,301,649,38,655
+in_gupta_emp,Gupta Empire,North India,Middle Ganga,320,550,98,388
+in_kadamba_emp,Kadamba Empire,Southern India,Deccan,345,550,103,91
+et_aksum_emp_2,Axum II,East Africa,,350,599,60,210
+in_kamarupa_k,Kamarupa Kingdom,Eastern South Asia,,350,1130,29,389
+kz_yueban,Yueban,Turkestan,,350,450,37,279
+hu_hun_k,Kingdom of the Huns,Central Europe,,376,469,17,280
+ye_himyar_2,Himyar II,Arabia,Yemeni Coastal Plain,378,525,104,354
+cn_later_yan_dyn,Later Yan Kingdom,North China,,385,409,32,256
+cn_later_qin_dyn,Later Qin Kingdom,North China,,386,417,41,257
+cn_northern_wei_dyn,Northern Wei,North China,Middle Yellow River Valley,386,534,113,258
+af_kidarite_k,Kidarite Kingdom,Afghanistan,Sogdiana,388,477,86,281
+it_western_roman_emp,Western Roman Empire - Late Antiquity,Southern Europe,Latium,395,476,122,185
+tr_east_roman_emp,East Roman Empire,Anatolia-Caucasus,Konya Plain,395,631,125,72
+iq_lakhmid_k,Lakhmid Kigdom,Arabia,,400,611,17,355
+ml_jenne_jeno_3,Jenne-jeno III,West Africa,Niger Inland Delta,400,899,118,430
+af_hephthalite_emp,Hephthalite Empire,Afghanistan,Sogdiana,408,561,115,129
+gb_anglo_saxon_1,Anglo-Saxon England I,Western Europe,,410,926,57,574
+sl_anuradhapura_3,Anurādhapura III,Sri Lanka,,428,614,44,631
+in_magadha_k,Magadha,North India,Middle Ganga,450,605,56,390
+us_woodland_4,Cahokia - Late Woodland II,Mississippi Basin,Cahokia,450,600,109,25
+in_maitraka_dyn,Maitraka Dynasty,North India,,470,790,7,391
+it_italy_k,Italian Kingdom Late Antiquity,Southern Europe,,476,489,34,548
+cn_southern_qi_dyn,Southern Qi State,South China,,479,502,34,259
+fr_merovingian_emp_1,Early Merovingian,Western Europe,Paris Basin,481,543,125,304
+ir_sassanid_emp_2,Sasanid Empire II,Iran,Susiana,488,642,125,130
+it_ostrogoth_k,Ostrogothic Kingdom,Southern Europe,Latium,489,554,125,186
+et_harla_k,Harla Kingdom,East Africa,,500,1500,31,644
+id_kalingga_k,Kalingga Kingdom,Maritime Southeast Asia,Central Java,500,732,68,47
+mx_monte_alban_3_b_4,Monte Alban IIIB and IV,Mexico,Valley of Oaxaca,500,900,118,529
+pe_cuzco_3,Cuzco - Early Intermediate II,Andes,Cuzco,500,649,121,79
+tz_early_tana_1,Early Tana 1,East Africa,,500,749,39,716
+bf_west_burkina_faso_yellow_6,West Burkina Faso Yellow II,West Africa,,501,700,30,622
+jp_asuka,Asuka,Northeast Asia,Kansai,538,710,118,146
+kh_funan_2,Funan II,Mainland Southeast Asia,Cambodian Basin,540,640,113,38
+fr_merovingian_emp_2,Middle Merovingian,Western Europe,Paris Basin,543,687,125,306
+in_badami_chalukya_emp,Chalukyas of Badami,Southern India,Deccan,543,753,113,92
+in_maukhari_dyn,Maukhari Dynasty,Southern India,,550,605,12,393
+kh_chenla,Chenla,Mainland Southeast Asia,Cambodian Basin,550,825,109,39
+gt_tikal_late_classic,Late Classic Tikal,Mexico,,555,869,27,591
+it_lombard_k,Lombard Kingdom,Southern Europe,,568,774,77,305
+it_ravenna_exarchate,Exarchate of Ravenna,Southern Europe,Latium,568,751,120,187
+sd_makuria_k_1,Makuria Kingdom I,Northeast Africa,,568,618,48,212
+cn_sui_dyn,Sui Dynasty,North China,Middle Yellow River Valley,581,618,126,260
+kg_western_turk_khaganate,Western Turk Khaganate,Turkestan,Sogdiana,582,630,111,282
+mn_turk_khaganate_1,Eastern Turk Khaganate,Mongolia,Orkhon Valley,583,630,119,283
+hu_avar_khaganate,Avar Khaganate,Central Europe,,586,822,50,284
+in_pandya_emp_2,Pandya Dynasty,Southern India,,590,915,44,697
+ni_kwararafa,Kwararafa,West Africa,,596,1820,22,658
+et_aksum_emp_3,Axum III,East Africa,,600,800,58,213
+in_gauda_k,Gauda Kingdom,Eastern South Asia,,600,625,14,783
+mn_shiwei,Shiwei,Mongolia,Orkhon Valley,600,1000,82,439
+si_pre_sape,Pre-Sape Sierra Leone,West Africa,,600,1400,38,616
+us_woodland_5,Cahokia - Late Woodland III,Mississippi Basin,Cahokia,600,750,111,26
+fr_aquitaine_duc_1,Duchy of Aquitaine I,Western Europe,,602,768,18,307
+uz_sogdiana_city_states,Sogdiana - City-States Period,Turkestan,Sogdiana,604,711,121,468
+sl_anuradhapura_4,Anurādhapura IV,Sri Lanka,,614,1017,44,629
+cn_tang_dyn_1,Tang Dynasty I,North China,Middle Yellow River Valley,617,763,125,261
+sd_makuria_k_2,Makuria Kingdom II,Northeast Africa,,619,849,49,215
+in_karkota_dyn,Karkota Dynasty,North India,,625,1339,16,395
+sa_rashidun_dyn,Yemen Hijaz,Arabia,,632,661,0,358
+tr_byzantine_emp_1,Byzantine Empire I,Anatolia-Caucasus,Konya Plain,632,866,127,73
+bd_khadga_dyn,Khadga Dynasty,Eastern South Asia,,650,700,26,791
+in_kannauj_varman_dyn,Kannauj - Varman Dynasty,North India,Middle Ganga,650,780,74,417
+mx_basin_of_mexico_8,Epiclassic Basin of Mexico,Mexico,Basin of Mexico,650,899,71,13
+ni_formative_yoruba,Late Formative Yoruba,West Africa,,650,1049,36,657
+pe_wari_emp,Wari Empire,Andes,Cuzco,650,999,119,80
+sy_umayyad_cal,Umayyad Caliphate,Levant,Southern Mesopotamia,661,750,124,131
+bg_bulgaria_early,Bulgaria - Early,Southeastern Europe,,681,864,41,308
+mn_turk_khaganate_2,Second Turk Khaganate,Mongolia,Orkhon Valley,682,744,118,440
+fr_merovingian_emp_3,Proto-Carolingian,Western Europe,Paris Basin,687,751,115,456
+mr_wagadu_2,Middle Wagadu Empire,West Africa,Niger Inland Delta,700,1077,120,216
+pa_cocle_2,Middle Greater Coclé,Caribbean,,700,1000,31,55
+zi_toutswe,Toutswe,Southern Africa,,700,1250,26,623
+bf_west_burkina_faso_red_1,West Burkina Faso Red I,West Africa,,701,1100,35,619
+jp_nara,Nara Kingdom,Northeast Asia,,710,794,119,263
+in_gurjara_pratihara_dyn,Gurjar-Pratihara Dynasty,North India,Middle Ganga,730,1030,75,418
+id_medang_k,Medang Kingdom,Maritime Southeast Asia,Central Java,732,1019,108,48
+mn_uygur_khaganate,Uigur Khaganate,Mongolia,Orkhon Valley,745,840,124,286
+iq_abbasid_cal_1,Abbasid Caliphate I,Mesopotamia,Southern Mesopotamia,750,946,127,132
+tz_early_tana_2,Early Tana 2,East Africa,,750,999,41,717
+us_emergent_mississippian_1,Cahokia - Emergent Mississippian I,Mississippi Basin,Cahokia,750,900,113,27
+fr_carolingian_emp_1,Carolingian Empire I,Western Europe,Paris Basin,752,840,122,309
+it_st_peter_rep_1,Republic of St Peter I,Southern Europe,Latium,752,904,122,188
+in_rashtrakuta_emp,Rashtrakuta Empire,Southern India,Deccan,753,973,116,93
+dz_tahert,Tahert,Maghreb,,761,909,54,217
+cn_tang_dyn_2,Tang Dynasty II,North China,Middle Yellow River Valley,763,907,121,264
+ma_idrisid_dyn,Idrisids,Maghreb,,789,917,44,218
+jp_heian,Heian,Northeast Asia,Kansai,794,1185,122,147
+bo_tiwanaku_2,Late Tiwanaku,Andes,,800,1149,18,560
+cd_kanem,Kanem,West Africa,,800,1379,38,614
+so_tunni_sultanate,Tunni Sultanate,East Africa,,800,1200,40,638
+tz_east_africa_ia_2,Late East Africa Iron Age,East Africa,,800,1150,23,772
+kh_angkor_1,Early Angkor,Mainland Southeast Asia,Cambodian Basin,802,1100,116,40
+uz_samanid_emp,Samanid Empire,Turkestan,Sogdiana,819,999,114,287
+ye_ziyad_dyn,Yemen Ziyadid Dynasty,Arabia,Yemeni Coastal Plain,822,1037,97,359
+gr_crete_emirate,The Emirate of Crete,Southeastern Europe,Crete,824,961,113,74
+fr_carolingian_emp_2,Carolingian Empire II,Western Europe,Paris Basin,840,987,121,311
+de_east_francia,East Francia,Central Europe,,842,919,83,798
+in_chola_emp,Chola Empire,Southern India,,849,1280,16,397
+sd_makuria_k_3,Makuria Kingdom III,Northeast Africa,,850,1099,48,219
+pk_sind_abbasid_fatimid,Sind - Abbasid-Fatimid Period,Pakistan,Kachi Plain,854,1193,104,133
+ir_saffarid_emp,Saffarid Caliphate,Iran,,861,1003,77,360
+bg_bulgaria_medieval,Bulgaria - Middle,Southeastern Europe,,865,1018,41,312
+tr_byzantine_emp_2,Byzantine Empire II,Anatolia-Caucasus,Konya Plain,867,1072,123,75
+eg_thulunid_ikhshidid,Egypt - Tulunid-Ikhshidid Period,Northeast Africa,Upper Egypt,868,969,124,361
+ru_novgorod_land,Novgorod Land,Eastern Europe,,880,1240,30,313
+ua_kievan_rus,Kievan Rus,Eastern Europe,,880,1242,45,314
+bd_chandra_dyn,Chandra Dynasty,Eastern South Asia,,900,1050,37,780
+ml_jenne_jeno_4,Jenne-jeno IV,West Africa,Niger Inland Delta,900,1300,117,431
+mx_monte_alban_5,Monte Alban V,Mexico,Valley of Oaxaca,900,1520,109,532
+mx_monte_alban_5_a,Monte Alban V Early Postclassic,Mexico,,900,1099,60,530
+mx_toltec,Toltecs,Mexico,Basin of Mexico,900,1199,78,14
+ni_hausa_k,Hausa bakwai,West Africa,,900,1808,48,669
+ni_igodomingodo,Igodomingodo,West Africa,,900,1450,22,660
+ug_early_nyoro,Early Nyoro,Central Africa,,900,1449,33,533
+us_emergent_mississippian_2,Cahokia - Emergent Mississippian II,Mississippi Basin,Cahokia,900,1049,112,34
+it_st_peter_rep_2,Rome - Republic of St Peter II,Southern Europe,Latium,904,1198,125,189
+cn_five_dyn,Five Dynasties Period,North China,,906,970,33,546
+mn_khitan_1,Khitan I,Mongolia,Orkhon Valley,907,1125,119,288
+tn_fatimid_cal,Fatimid Caliphate,Northeast Africa,Upper Egypt,909,1171,128,221
+de_empire_1,Holy Roman Empire - Ottonian-Salian Dynasty,Central Europe,,919,1125,76,797
+gb_anglo_saxon_2,Anglo-Saxon England II,Western Europe,,927,1065,56,606
+is_icelandic_commonwealth,Icelandic Commonwealth,Northern Europe,Iceland,930,1262,119,115
+ir_buyid_confederation,Buyid Confederation,Iran,Susiana,932,1062,121,362
+in_chaulukya_dyn,Chaulukya Dynasty,North India,,941,1245,25,399
+in_chandela_k,Chandela Kingdom,North India,,950,1308,19,400
+kg_kara_khanid_dyn,Kara-Khanids,Turkestan,Sogdiana,950,1212,118,289
+cn_northern_song_dyn,Northern Song,North China,Middle Yellow River Valley,960,1127,124,425
+in_chauhana_dyn,Chauhana Dynasty,North India,,973,1192,28,401
+in_kalyani_chalukya_emp,Chalukyas of Kalyani,Southern India,Deccan,973,1189,114,94
+tn_zirid_dyn,Zirids,Maghreb,,973,1148,50,222
+in_paramara_dyn,Paramara Dynasty,Southern India,,974,1235,11,402
+ge_georgia_k_2,Kingdom of Georgia II,Anatolia-Caucasus,,975,1243,51,290
+fr_capetian_k_1,Proto-French Kingdom,Western Europe,Paris Basin,987,1150,117,457
+af_ghaznavid_emp,Ghaznavid Empire,Afghanistan,,998,1040,13,363
+mn_mongol_early,Early Mongols,Mongolia,Orkhon Valley,1000,1206,114,442
+ni_yoruba_classic,Classical Ife,West Africa,,1000,1400,50,656
+pa_cocle_3,Late Greater Coclé,Caribbean,,1000,1515,40,56
+pe_cuzco_5,Cuzco - Late Intermediate I,Andes,Cuzco,1000,1250,117,81
+tz_tana,Classic Tana,East Africa,,1000,1498,46,710
+us_hawaii_1,Hawaii I,Polynesia,Big Island Hawaii,1000,1200,112,17
+af_ghur_principality,Ghur Principality,Afghanistan,Kachi Plain,1025,1215,116,134
+cn_xixia,Xixia,Mongolia,,1032,1227,37,291
+ma_almoravid_dyn,Almoravids,Maghreb,,1035,1150,63,223
+ir_seljuk_sultanate,Seljuk Sultanate,Iran,Susiana,1037,1157,126,364
+ye_warlords,Yemen - Era of Warlords,Arabia,Yemeni Coastal Plain,1038,1174,100,365
+ni_nri_k,Ọ̀ràézè Ǹrì,West Africa,,1043,1911,56,668
+mm_bagan,Bagan,Mainland Southeast Asia,,1044,1287,45,379
+id_kediri_k,Kediri Kingdom,Maritime Southeast Asia,Central Java,1049,1222,97,49
+co_tairona,Tairona,Caribbean,North Colombia,1050,1524,116,436
+us_cahokia_1,Cahokia - Lohman-Stirling,Mississippi Basin,Cahokia,1050,1199,112,32
+es_castile_k,Castile Kingdom,Southern Europe,,1065,1230,8,321
+gb_england_norman,Norman England,Western Europe,,1066,1153,94,586
+sl_polonnaruva,Polonnaruwa,Sri Lanka,,1070,1255,40,630
+tr_byzantine_emp_3,Byzantine Empire III,Anatolia-Caucasus,Crete,1073,1204,122,76
+tr_rum_sultanate,Rum Sultanate,Anatolia-Caucasus,Konya Plain,1077,1307,116,171
+mr_wagadu_3,Later Wagadu Empire,West Africa,Niger Inland Delta,1078,1203,110,224
+bd_yadava_varman_dyn,Yadava-Varman Dynasty,Eastern South Asia,,1080,1150,21,795
+in_gahadavala_dyn,Gahadavala Dynasty,North India,Middle Ganga,1085,1193,83,405
+bd_sena_dyn,Sena Dynasty,Eastern South Asia,,1095,1245,37,793
+bf_mossi_k_1,Mossi,West Africa,,1100,1897,22,620
+bf_west_burkina_faso_red_2,West Burkina Faso Red II and III,West Africa,,1100,1400,46,617
+kh_angkor_2,Classical Angkor,Mainland Southeast Asia,Cambodian Basin,1100,1220,116,41
+ni_allada_k,Allada,West Africa,,1100,1724,42,659
+mx_monte_alban_5_b,Monte Alban V Late Postclassic,Mexico,,1101,1520,64,531
+us_chaco_bonito_3,Chaco Canyon - Late Bonito phase,Western North America,,1101,1140,40,576
+et_showa_sultanate,Shoa Sultanate,East Africa,,1108,1285,44,643
+in_hoysala_k,Hoysala Kingdom,Southern India,Deccan,1108,1346,110,95
+cn_later_great_jin,Jin Dynasty,North China,Middle Yellow River Valley,1115,1234,118,266
+de_empire_2,Holy Roman Empire - Hohenstaufen and Welf Dynasties,Central Europe,,1126,1254,21,799
+ib_banu_ghaniya,Banu Ghaniya,Maghreb,,1126,1227,53,226
+cn_southern_song_dyn,Southern Song,South China,,1127,1279,53,426
+ua_russian_principate,Russian Principate,Eastern Europe,,1133,1240,16,293
+et_zagwe,Zagwe,East Africa,,1137,1269,51,227
+ni_benin_emp,Benin Empire,West Africa,,1140,1897,51,672
+us_chaco_mcelmo,Chaco Canyon - McElmo phase,Western North America,,1141,1200,0,583
+bd_deva_dyn,Deva Dynasty,Eastern South Asia,,1150,1300,22,779
+bo_titicaca_early_pacajes,Titicaca Basin - Early Pacajes phase,Andes,,1150,1450,0,580
+fr_capetian_k_2,French Kingdom - Late Capetian,Western Europe,Paris Basin,1150,1328,118,458
+mw_pre_maravi,Pre-Maravi,Southern Africa,,1151,1399,13,773
+gb_england_plantagenet,Plantagenet England,Western Europe,,1154,1485,89,579
+in_kalachuri_emp,Kalachuris of Kalyani,Southern India,,1157,1184,22,406
+tm_khwarezmid_emp,Khwarezmid Empire,Turkestan,,1157,1231,68,295
+eg_ayyubid_sultanate,Ayyubid Sultanate,Northeast Africa,Upper Egypt,1171,1250,128,367
+in_kakatiya_dyn,Kakatiya Dynasty,Southern India,,1175,1324,32,407
+jp_kamakura,Kamakura Shogunate,Northeast Asia,Kansai,1185,1333,125,148
+in_yadava_dyn,Yadava Dynasty,North India,,1190,1318,18,408
+iq_abbasid_cal_2,Abbasid Caliphate II,Mesopotamia,Southern Mesopotamia,1191,1258,127,484
+it_sicily_k_2,Kingdom of Sicily - Hohenstaufen and Angevin dynasties,Southern Europe,,1194,1281,46,326
+de_empire_2_sub,Holy Roman Empire - Hohenstaufen Faction,Central Europe,,1198,1215,0,807
+it_papal_state_1,Papal States - High Medieval Period,Southern Europe,Latium,1198,1309,125,190
+mx_basin_of_mexico_10,Middle Postclassic Basin of Mexico,Mexico,Basin of Mexico,1200,1426,81,15
+us_cahokia_2,Cahokia - Moorehead,Mississippi Basin,Cahokia,1200,1275,111,33
+us_hawaii_2,Hawaii II,Polynesia,Big Island Hawaii,1200,1580,115,18
+it_venetian_rep_3,Republic of Venice III,Southern Europe,Crete,1204,1563,98,544
+in_delhi_sultanate,Delhi Sultanate,North India,Kachi Plain,1206,1526,120,135
+mn_mongol_emp,Mongol Empire,Mongolia,Orkhon Valley,1206,1270,105,267
+in_pandya_emp_3,Pandya Empire,Southern India,,1216,1323,37,627
+kh_angkor_3,Late Angkor,Mainland Southeast Asia,Cambodian Basin,1220,1432,127,42
+uz_chagatai_khanate,Chagatai Khanate,Turkestan,Sogdiana,1227,1402,111,296
+ye_rasulid_dyn,Rasulid Dynasty,Arabia,Yemeni Coastal Plain,1229,1453,102,368
+es_leon_castille,Leon & Castille,Southern Europe,,1230,1715,2,329
+ml_mali_emp,Mali Empire,West Africa,Niger Inland Delta,1230,1410,120,229
+es_castile_crown,Crown of Castile,Southern Europe,,1231,1515,11,815
+sl_dambadeniya,Dambadaneiya,Sri Lanka,,1232,1293,34,628
+dz_tlemcen,Tlemcen,Maghreb,,1235,1554,52,230
+th_sukhotai,Sukhotai,Mainland Southeast Asia,,1238,1419,42,380
+ru_golden_horde,Golden Horde,Pontic-Caspian,,1240,1440,77,573
+pe_cuzco_6,Cuzco - Late Intermediate II,Andes,Cuzco,1250,1400,119,82
+so_ajuran_sultanate,Ajuran Sultanate,East Africa,,1250,1700,54,639
+de_empire_3,Holy Roman Empire - Fragmented Period,Central Europe,,1255,1453,0,800
+ir_il_khanate,Ilkhanate,Iran,Susiana,1256,1339,114,172
+eg_mamluk_sultanate_1,Egypt - Mamluk Sultanate I,Northeast Africa,Upper Egypt,1260,1348,130,232
+no_norway_k_2,Kingdom of Norway II,Northern Europe,Iceland,1262,1396,121,116
+my_malacca_sultanate_22222,Malacca Sultanate,Maritime Southeast Asia,,1270,1415,54,235
+zi_great_zimbabwe,Great Zimbabwe,Southern Africa,,1270,1550,31,624
+cn_yuan_dyn,Great Yuan,North China,Middle Yellow River Valley,1271,1368,118,268
+us_cahokia_3,Cahokia - Sand Prairie,Mississippi Basin,Cahokia,1275,1400,111,28
+in_kampili_k,Kampili Kingdom,Southern India,Deccan,1280,1327,105,96
+so_ifat_sultanate,Ifat Sultanate,East Africa,,1280,1375,54,646
+se_waalo_k,Kingdom of Waalo,West Africa,,1287,1855,28,678
+id_majapahit_k,Majapahit Kingdom,Maritime Southeast Asia,Central Java,1292,1518,109,50
+tr_ottoman_emirate,Ottoman Emirate,Anatolia-Caucasus,Konya Plain,1299,1402,123,173
+et_hadiya_sultanate,Hadiya Sultanate,East Africa,,1300,1680,32,645
+ni_oyo_emp_1,Oyo,West Africa,,1300,1535,63,663
+so_habr_yunis,Habr Yunis,East Africa,,1300,1886,48,640
+so_isaaq_sultanate,Isaaq Sultanate,East Africa,,1300,1886,41,654
+us_proto_haudenosaunee,Proto-Haudenosaunee Confederacy,East Coast,Finger Lakes,1300,1565,48,100
+cz_bohemian_k_2,Kingdom of Bohemia - Luxembourgian and Jagiellonian Dynasty,Central Europe,,1310,1526,69,568
+er_medri_bahri,Medri Bahri,East Africa,,1310,1889,36,647
+sl_jaffa_k,Jaffna,Sri Lanka,,1310,1591,31,634
+fr_valois_k_1,French Kingdom - Early Valois,Western Europe,Paris Basin,1328,1450,117,333
+pk_samma_dyn,Sind - Samma Dynasty,Pakistan,Kachi Plain,1335,1521,107,136
+in_vijayanagara_emp,Vijayanagara Empire,Southern India,Deccan,1336,1646,117,97
+ir_jayarid_khanate,Jayarid Khanate,Iran,,1336,1393,33,369
+jp_ashikaga,Ashikaga Shogunate,Northeast Asia,Kansai,1336,1467,125,149
+bd_bengal_sultanate,Bengal Sultanate,Eastern South Asia,,1338,1538,33,409
+ir_ak_koyunlu,Ak Koyunlu,Iran,Susiana,1339,1501,117,508
+eg_mamluk_sultanate_2,Egypt - Mamluk Sultanate II,Northeast Africa,Upper Egypt,1348,1412,130,236
+se_sine_k,Kingdom of Sine,West Africa,,1350,1887,26,677
+se_jolof_emp,Jolof Empire,West Africa,,1360,1549,35,679
+cn_ming_dyn,Great Ming,North China,Middle Yellow River Valley,1368,1644,121,269
+kz_oirat,Oirats,Turkestan,,1368,1630,18,297
+mn_mongol_late,Late Mongols,Mongolia,Orkhon Valley,1368,1690,109,443
+uz_timurid_emp,Timurid Empire,Turkestan,Sogdiana,1370,1526,126,370
+pe_inca_emp,Inca Empire,Andes,Cuzco,1375,1532,124,83
+so_adal_sultanate,Adal Sultanate,East Africa,,1375,1543,55,637
+ml_songhai_1,Songhai Empire,Sahel,,1376,1493,66,237
+it_papal_state_2,Papal States - Renaissance Period,Southern Europe,Latium,1378,1527,125,191
+ni_bornu_emp,Kanem-Borno,West Africa,,1380,1893,54,670
+et_kaffa_k,Kingdom of Kaffa,East Africa,,1390,1897,33,650
+in_sharqi_dyn,Sharqi,North India,,1394,1479,19,412
+my_malacca_sultanate,Malacca Sultanate,Maritime Southeast Asia,,1396,1511,42,383
+mw_early_maravi,Early Maravi,Southern Africa,,1400,1499,22,774
+ru_sakha_early,Sakha - Early,Siberia,Lena River Valley,1400,1632,120,194
+si_sape,Sape,West Africa,,1400,1550,28,621
+us_oneota,Oneota,Mississippi Basin,Cahokia,1400,1650,90,29
+bf_west_burkina_faso_red_4,West Burkina Faso Red IV,West Africa,,1401,1500,43,618
+tr_ottoman_emp_1,Ottoman Empire I,Anatolia-Caucasus,Konya Plain,1402,1517,121,174
+ug_buganda_k_1,Buganda I,East Africa,,1408,1716,34,685
+eg_mamluk_sultanate_3,Egypt - Mamluk Sultanate III,Northeast Africa,Upper Egypt,1412,1517,130,239
+mx_aztec_emp,Aztec Empire,Mexico,Basin of Mexico,1427,1526,79,16
+kh_khmer_k,Khmer Kingdom,Mainland Southeast Asia,Cambodian Basin,1432,1594,121,43
+ru_kazan_khanate,Kazan Khanate,Pontic-Caspian,,1438,1552,51,298
+ru_crimean_khanate,Crimean Khanate,Pontic-Caspian,,1440,1783,41,299
+fr_valois_k_2,French Kingdom - Late Valois,Western Europe,Paris Basin,1450,1589,119,459
+ug_bunyoro_k_1,Cwezi Dynasty,Central Africa,,1450,1699,33,534
+ug_nkore_k_1,Nkore,East Africa,,1450,1749,33,688
+zi_mutapa,Mutapa,Southern Africa,,1450,1880,32,626
+at_habsburg_1,Austria - Habsburg Dynasty I,Central Europe,,1454,1648,70,565
+ye_tahirid_dyn,Yemen - Tahirid Dynasty,Arabia,Yemeni Coastal Plain,1454,1517,104,372
+ma_wattasid_dyn,Wattasid,Maghreb,,1465,1554,43,240
+jp_sengoku_jidai,Warring States Japan,Northeast Asia,Kansai,1467,1568,111,150
+ru_moskva_rurik_dyn,"Grand Principality of Moscow, Rurikid Dynasty",Eastern Europe,,1480,1613,66,337
+gb_tudor_stuart,England Tudor-Stuart,Western Europe,,1486,1689,87,302
+se_great_fulo_emp,Denyanke Kingdom,West Africa,,1490,1776,34,681
+se_saloum_k,Kingdom of Saloum,West Africa,,1490,1863,36,675
+ao_kongo_2,Kingdom of Congo,Central Africa,,1491,1568,54,241
+ml_songhai_2,Songhai Empire - Askiya Dynasty,West Africa,Niger Inland Delta,1493,1591,121,242
+zi_torwa_rozvi,Torwa-Rozvi,Southern Africa,,1494,1850,27,625
+pt_portuguese_emp_1,Portuguese Empire - Renaissance Period,Southern Europe,,1495,1579,49,708
+gm_kaabu_emp,Kaabu,West Africa,,1500,1867,37,608
+mw_northern_maravi_k,Northern Maravi Kingdom,Southern Africa,,1500,1621,23,775
+tz_karagwe_k,Karagwe,East Africa,,1500,1916,36,686
+uz_shaybanid_k,Shaybanid Kingdom,Turkestan,,1500,1598,5,301
+gh_akan,Akan - Pre-Ashanti,West Africa,Ghanaian Coast,1501,1701,115,113
+ir_safavid_emp,Safavid Empire,Iran,Susiana,1501,1722,125,374
+et_funj_sultanate,Funj Sultanate,East Africa,,1504,1820,53,649
+es_spanish_emp_1,Spanish Empire I,Southern Europe,Cuzco,1516,1715,123,84
+tr_ottoman_emp_2,Ottoman Empire II,Anatolia-Caucasus,Konya Plain,1517,1683,127,175
+in_mughal_emp,Mughal Empire,North India,Kachi Plain,1526,1858,108,98
+it_papal_state_3,Papal States - Early Modern Period I,Southern Europe,Latium,1527,1648,124,192
+in_madurai_nayaks,Nayaks of Madurai,Southern India,,1529,1736,42,705
+in_thanjavur_nayaks,Nayaks of Thanjavur,Southern India,,1532,1676,36,704
+ec_shuar_1,Shuar - Colonial,Amazonia,Lowland Andes,1534,1830,122,196
+bd_twelve_bhuyans,Twelve Bhuyans,Eastern South Asia,,1538,1612,24,782
+se_cayor_k,Kingdom of Cayor,West Africa,,1549,1864,27,674
+se_jolof_k,Kingdom of Jolof,West Africa,,1549,1865,33,682
+se_baol_k,Kingdom of Baol,West Africa,,1550,1890,38,676
+si_mane_emp,Mane,West Africa,,1550,1650,25,611
+ma_saadi_sultanate,Saadi Sultanate,Maghreb,Niger Inland Delta,1554,1659,118,432
+it_venetian_rep_4,Republic of Venice IV,Southern Europe,Crete,1564,1797,94,545
+us_haudenosaunee_1,Haudenosaunee Confederacy - Early,East Coast,Finger Lakes,1566,1713,123,101
+id_mataram_k,Mataram Sultanate,Maritime Southeast Asia,Central Java,1568,1755,107,51
+jp_azuchi_momoyama,Japan - Azuchi-Momoyama,Northeast Asia,Kansai,1568,1603,120,151
+us_hawaii_3,Hawaii III,Polynesia,Big Island Hawaii,1580,1778,118,19
+fr_bourbon_k_1,French Kingdom - Early Bourbon,Western Europe,Paris Basin,1589,1660,120,460
+th_ayutthaya,Ayutthaya,Mainland Southeast Asia,Cambodian Basin,1593,1767,112,44
+uz_janid_dyn,Khanate of Bukhara,Turkestan,Sogdiana,1599,1747,112,469
+ni_igala_k,Igala,West Africa,,1600,1900,42,667
+tz_milansi_k,Fipa,East Africa,,1600,1890,28,693
+ni_oyo_emp_2,Ilú-ọba Ọ̀yọ́,West Africa,,1601,1835,49,661
+jp_tokugawa_shogunate,Tokugawa Shogunate,Northeast Asia,Kansai,1603,1868,123,152
+ru_romanov_dyn_1,"Russian Empire, Romanov Dynasty I",Eastern Europe,,1614,1775,67,600
+mw_maravi_emp,Maravi Empire,Southern Africa,,1622,1870,23,776
+mo_alawi_dyn_1,Alaouite Dynasty I,Maghreb,,1631,1727,38,578
+ru_sakha_late,Sakha - Late,Siberia,Lena River Valley,1632,1900,120,195
+ye_qasimid_dyn,Yemen - Qasimid Dynasty,Arabia,Yemeni Coastal Plain,1637,1805,114,541
+ye_qasimid_dyn_222222,Qasimid Dynasty XXXXXXX,Arabia,,1637,1805,13,785
+pt_portuguese_emp_2,Portuguese Empire - Early Modern,Southern Europe,,1640,1806,64,709
+us_early_illinois_confederation,Early Illinois Confederation,Mississippi Basin,Cahokia,1640,1717,106,30
+cn_qing_dyn_1,Early Qing,North China,Middle Yellow River Valley,1644,1796,120,1
+it_papal_state_4,Papal States - Early Modern Period II,Southern Europe,Latium,1648,1809,125,193
+nl_dutch_emp_1,Dutch Empire,Western Europe,,1648,1795,61,632
+at_habsburg_2,Austria - Habsburg Dynasty II,Central Europe,,1649,1918,87,567
+Early Niynginya,Kingdom of Nyinginya,East Africa,,1650,1897,53,687
+et_harar_emirate,Emirate of Harar,East Africa,,1650,1875,51,652
+id_iban_1,Iban - Pre-Brooke,Maritime Southeast Asia,Kapuasi Basin,1650,1841,124,153
+ml_segou_k,Segou Kingdom,West Africa,Niger Inland Delta,1650,1712,88,433
+si_early_modern_interior,Early Modern Sierra Leone,West Africa,,1650,1896,37,607
+fr_bourbon_k_2,French Kingdom - Late Bourbon,Western Europe,Paris Basin,1660,1815,118,461
+mn_zungharian_emp,Zungharian Empire,Mongolia,Orkhon Valley,1670,1757,112,444
+ni_whydah_k,Whydah,West Africa,,1671,1727,46,662
+in_thanjavur_maratha_k,Thanjavur Maratha Kingdom,Southern India,,1675,1799,45,699
+bu_burundi_k,Burundi,East Africa,,1680,1903,39,690
+tr_ottoman_emp_3,Ottoman Empire III,Anatolia-Caucasus,Konya Plain,1683,1839,122,176
+gb_british_emp_1,British Empire I,Western Europe,Deccan,1690,1849,99,587
+ni_aro,Aro,West Africa,,1690,1902,36,665
+rw_bugesera_k,Bugesera,East Africa,,1700,1799,37,694
+rw_gisaka_k,Gisaka,East Africa,,1700,1867,37,692
+rw_mubari_k,Mubari,East Africa,,1700,1896,36,691
+rw_ndorwa_k,Ndorwa,East Africa,,1700,1800,35,689
+tz_buhayo_k,Buhaya,East Africa,,1700,1890,36,696
+ug_bunyoro_k_2,Bito Dynasty,Central Africa,,1700,1894,49,535
+cn_hmong_1,Hmong - Late Qing,South China,Southern China Hills,1701,1895,98,470
+gh_ashanti_emp,Ashanti Empire,West Africa,Ghanaian Coast,1701,1895,123,114
+in_carnatic_sul,Carnatic Sultanate,Southern India,,1710,1801,43,701
+ml_bamana_k,Bamana kingdom,West Africa,Niger Inland Delta,1712,1861,90,434
+us_haudenosaunee_2,Haudenosaunee Confederacy - Late,East Coast,Finger Lakes,1714,1848,122,102
+ni_dahomey_k,Foys,West Africa,,1715,1894,62,671
+es_spanish_emp_2,Spanish Empire II,Southern Europe,,1716,1814,62,570
+bd_nawabs_of_bengal,Nawabs of Bengal,Eastern South Asia,,1717,1757,35,781
+ug_buganda_k_2,Buganda II,East Africa,,1717,1894,50,683
+gu_futa_jallon,Futa Jallon,West Africa,,1725,1896,36,610
+mo_alawi_dyn_2,Alawi Dynasty,Maghreb,,1728,1912,0,585
+et_aussa_sultanate,Early Sultanate of Aussa,East Africa,,1734,1895,40,653
+pg_orokaiva_pre_colonial,Orokaiva - Pre-Colonial,New Guinea,Oro PNG,1734,1883,122,445
+af_durrani_emp,Durrani Empire,Afghanistan,Kachi Plain,1747,1826,113,137
+om_busaidi_imamate_1,Imamate of Oman and Muscat,Arabia,,1749,1895,29,711
+so_geledi_sultanate,Sultanate of Geledi,East Africa,,1750,1911,53,642
+so_majeerteen_sultanate,Majeerteen Sultanate,East Africa,,1750,1926,44,648
+ug_nkore_k_2,Nkore,East Africa,,1750,1901,42,695
+in_east_india_co,British East India Company,Eastern South Asia,,1757,1858,36,778
+fm_truk_1,Chuuk - Early Truk,Polynesia,Chuuk Islands,1775,1886,121,57
+in_achik_1,Early A'chik,Eastern South Asia,Garo Hills,1775,1867,123,111
+ru_romanov_dyn_2,"Russian Empire, Romanov Dynasty II",Eastern Europe,,1776,1917,80,571
+se_futa_toro_imamate,Imamate of Futa Toro,West Africa,,1776,1860,42,680
+us_antebellum,Antebellum US,East Coast,,1776,1865,72,563
+us_kamehameha_k,Kingdom of Hawaii - Kamehameha Period,Polynesia,Big Island Hawaii,1778,1819,113,20
+et_gomma_k,Kingdom of Gomma,East Africa,,1780,1886,42,641
+th_rattanakosin,Rattanakosin,Mainland Southeast Asia,Cambodian Basin,1782,1873,119,45
+si_freetown_1,Freetown,West Africa,,1787,1808,30,609
+et_jimma_k,Kingdom of Jimma,East Africa,,1790,1932,56,636
+ir_qajar_dyn,Qajar Dynasty,Iran,Susiana,1794,1925,103,509
+cn_qing_dyn_2,Late Qing,North China,Middle Yellow River Valley,1796,1912,125,2
+et_gumma_k,Kingdom of Gumma,East Africa,,1800,1897,40,651
+ni_sokoto_cal,Sokoto Caliphate,West Africa,,1804,1904,63,666
+mx_mexico_1,Early United Mexican States,Mexico,,1810,1920,69,569
+fr_france_napoleonic,Napoleonic France,Western Europe,,1816,1870,84,566
+ni_wukari_fed,Wukari Federation,West Africa,,1820,1899,34,673
+us_hawaii_k,Kingdom of Hawaii - Post-Kamehameha Period,Polynesia,Big Island Hawaii,1820,1898,71,21
+ug_toro_k,Toro,East Africa,,1830,1896,38,684
+ec_shuar_2,Shuar - Ecuadorian,Amazonia,Lowland Andes,1831,1931,120,197
+tr_ottoman_emp_4,Ottoman Empire IV,Anatolia-Caucasus,Konya Plain,1839,1922,82,177
+id_iban_2,Iban - Brooke Raj and Colonial,Maritime Southeast Asia,Kapuasi Basin,1841,1987,124,154
+gb_british_emp_2,British Empire II,Western Europe,,1850,1968,122,786
+us_united_states_of_america_reconstruction,Us Reconstruction-Progressive,East Coast,,1866,1933,76,575
+at_austro_hungarian_emp,Austro-Hungarian Monarchy,Central Europe,,1867,1918,32,572
+in_achik_2,Late A'chik,Eastern South Asia,Garo Hills,1867,1956,122,112
+tr_ottoman_emp_4_copy,Yemen - Ottoman period,Anatolia-Caucasus,,1873,1920,78,542
+pg_orokaiva_colonial,Orokaiva - Colonial,New Guinea,Oro PNG,1884,1942,113,446
+fm_truk_2,Chuuk - Late Truk,Polynesia,Chuuk Islands,1886,1948,119,58
+cn_hmong_2,Hmong - Early Chinese,South China,Southern China Hills,1895,1941,108,471
+ru_soviet_union,Soviet Union,Eastern Europe,,1918,1991,60,601
+mx_mexico_2,Late United Mexican States,Mexico,,1921,2020,0,582

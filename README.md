@@ -1,124 +1,41 @@
-<a className="gh-badge" href="https://datahub.io/core/seshat"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
+Around 3000 BCE the largest state in this data, Egypt, had about 1 million people. By 1938 the British Empire had 531 million. Seshat is a project, begun in 2011, in which historians and archaeologists turn what is known about past societies into data that can be compared: how many people, how much land, whether there were judges, coins, cavalry or a belief in hell. This is its Polaris-2026 release, cleaned up: 626 societies and about 54,000 facts.
 
----
-type: dataset
-homepage: https://seshatdatabank.info
-tags:
-  - topic-history
-  - data-on-github
-  - license-nc
-  - license-confused
----
+## What stands out
 
-# Seshat: Global History Databank
-
-Seshat is a historical database that collects what is currently known about the social and political organization of human societies over time. Founded in 2011.
-
-🔗 https://seshat-db.com
-
-Related info site: https://seshatdatabank.info
-
-![image](https://github.com/datasets/seshat/assets/180658/62c4099c-9b93-4838-8045-ba2a17340d00)
+- **Gods that punish wrongdoing were common early; punishment after death came later.** In 500 BCE one coded society in nine believed in punishment after death. By 1000 CE it was four in five. The shift shows inside regions too: in Iran it went from 2 of 12 societies starting before 1 CE to all 9 after, and in North China from 0 of 10 to 7 of 10. Egypt held the belief throughout, and in Mexico only 1 of 14 societies did.
+- **The largest city passed a million, then stayed near that for well over a thousand years.** Seshat puts Rome at 1 to 1.2 million people in 100 CE. No later city in the data is put higher until Edo (now Tokyo), with 1.3 million in 1721.
+- **Half of the crises involved civil war.** Of 159 crises where the answer is known, 84 did. Population collapse was rare: 7 of 165. The Hundred Years' War and the Russian Revolution had the most consequences, 12 each of the 19 that count events.
+- **Much is not known, and Seshat says so.** One fact in seven is coded "unknown".
 
 ## Data
 
-Data is available for download 🎉 but not openly licensed (NC restriction) 😬
+- `data/polities.csv`: the 626 societies ("polities"), with name, region, and first and last year.
+- `data/observations.csv`: every fact, one per row: polity, variable, value, how certain it is, and the years it applies to.
+- `data/variables.csv`: the 160 variables, with Seshat's definitions and units.
+- `data/crises.csv`: 166 crises, from the fall of Akkad to the 20th century, and which of 21 things happened.
+- `data/polity-scale.csv`: population (people), territory (km²) and largest settlement (people), with one year per estimate, ready to chart.
+- `data/beliefs-by-century.csv` and `data/crisis-consequences.csv`: the numbers behind the second and third charts.
 
-Have cached copies of files in [`data` folder](./data/).
+Years are whole numbers and negative years are BCE. In `observations.csv`, no year means the value holds for the whole life of the polity; only 4% of rows have their own year. Number variables have a `number_from` and a `number_to`: usually a low and a high estimate, sometimes the value at the start and end of a period.
 
-![image](https://github.com/datasets/seshat/assets/180658/4d4c75ce-928f-40ed-b80f-f7572f669461)
+## Caveats
 
-### Equinox
+- **This is not a random sample of history.** Seshat began with 35 areas around the world and has added to them. Shares are shares of the societies coded, not of all societies. Few are coded for early dates: 9 for belief in punishment after death in 500 BCE, 30 in 1000 CE.
+- **Estimates can be very wide.** The Maurya Empire's population is given as 15.5 to 181 million. The first chart uses the middle of each range, and where Seshat gives no date it uses the middle of the polity's life.
+- **How societies are coded is debated.** A 2019 paper in *Nature* on moralizing gods that used Seshat data was [retracted in 2021](https://doi.org/10.1038/s41586-021-03656-3) after criticism of how missing evidence had been treated. "Unknown" and "absent" are kept apart here.
+- **What we changed.** We left out 2,078 rows with no value and 186 exact repeats, and spelled out Seshat's codes (P, IA, SU) as words. We corrected one figure, the Habsburg territory in 1790, to match Seshat's live database (673,397 km², not 673,396,908). New York's population in 1880 (11,911,608) is also clearly wrong, but Seshat still gives it, so it is kept and marked in `polity-scale.csv`.
+- **What we left out.** Human sacrifice and luxury goods (1,547 rows) are in the Polaris-2026 file, but Seshat's codebook marks them as private, and its terms do not allow private data to be republished.
 
-Equinox is consolidated database with a snapshot of everything they have (roughly)
+## Source and licence
 
-Equinox file is downloadable from zenodo: https://doi.org/10.5281/zenodo.6642229 and also on github 🎉 https://github.com/seshatdb/Equinox_Data
+[Seshat: Global History Databank](https://seshat-db.com), [Polaris-2026 release](https://seshatdatabank.info/data), file of 25 February 2026 from [Seshat's GitHub](https://github.com/Seshat-Global-History-Databank/build_polaris_dataset), with definitions and crisis names from the Seshat database.
 
-> Second, we periodically publish “snapshots” of the Seshat Databank for well-curated variables and polities. The current such data release is Equinox-2020, which presents data in both browsable format and through a spreadsheet. Whereas the spreadsheet contains data in computer-readable form suitable for statistical analyses, Seshat Data Browser also includes narrative paragraphs, explaining the codes, as well as references. Equinox-2020 is forward looking and brings together all data upon which the next series of forthcoming publications is based. This approach allows our collaborators and other domain experts to browse our data and suggest improvements.
+Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as set out in [Seshat's user agreement](https://seshat-db.com/terms/current/). You may share and adapt the data, also commercially, if you credit Seshat, say what you changed and use the same licence. The credit line Seshat asks for: "This research used data from the Seshat Databank (https://seshat-db.com) under the Creative Commons Attribution–ShareAlike 4.0 International License (CC BY-SA 4.0)."
 
-### _Social Complexity Dataset_
+Please also cite Turchin, P. et al. (2015), "Seshat: The Global History Databank", *Cliodynamics* 6(1): 77–107, https://doi.org/10.21237/C7clio6127917.
 
-Download the Social Complexity dataset [here](https://seshat-db.com/download_oldcsv/sc_dataset.12.2017.xlsx/)
+This is DataHub's cleaned version, not an official Seshat product.
 
-Please include the following text in any publication using these data: 
+## Upkeep
 
-_This research employed data from the Seshat Databank (seshatdatabank.info) under Creative Commons Attribution Non-Commercial (CC By-NC SA) licensing._
-
-And cite: 
-
-- Turchin, P., R. Brennan, T. E. Currie, K. Feeney, P. François, […] H. Whitehouse. 2015. “Seshat: The Global History Databank.” Cliodynamics 6(1): 77–107. https://doi.org/10.21237/C7clio6127917.
-- Turchin, P., T. E. Currie, H. Whitehouse, P. François, K. Feeney,  […] C. Spencer. 2017. “Quantitative historical analysis uncovers a single dimension of complexity that structures global variation in human social organization.” PNAS. http://www.pnas.org/content/early/2017/12/20/1708800115.full.  
-
-### _Agricultural Productivity Dataset_
-
-Download the Agri dataset [here](https://seshat-db.com/download_oldcsv/agri_dataset.07.2020.csv/)
-
-Please include the following text in any publication using these data: 
-
-_This research employed data from the Seshat Databank (seshatdatabank.info) under Creative Commons Attribution Non-Commercial (CC By-NC SA) licensing._
-
-And cite: 
-
-- Turchin, P., R. Brennan, T. E. Currie, K. Feeney, P. François, […] H. Whitehouse. 2015. “Seshat: The Global History Databank.” Cliodynamics 6(1): 77–107. https://doi.org/10.21237/C7clio6127917.
-- Turchin, Peter, Thomas Currie, Christina Collins, Jill Levine, Oluwole Oyebamiji, Neil R. Edwards, Philip B. Holden, et al. “An Integrative Approach to Estimating Productivity in Past Societies Using Seshat: Global History Databank:” The Holocene 31, no. 6 (2021): 1055–65. https://doi.org/10.1177/0959683621994644. 
-
-### _Axial Age Dataset_
-
-Download the Axial Age dataset [here](https://seshat-db.com/download_oldcsv/axial_dataset.05.2018.csv/)
-
-Please include the following text in any publication using these data: 
-
-_This research employed data from the Seshat Databank (seshatdatabank.info) under Creative Commons Attribution Non-Commercial (CC By-NC SA) licensing._
-
-And cite: 
-
-- Turchin, P., R. Brennan, T. E. Currie, K. Feeney, P. François, […] H. Whitehouse. 2015. “Seshat: The Global History Databank.” Cliodynamics 6(1): 77–107. https://doi.org/10.21237/C7clio6127917.
-- Mullins, D., D. Hoyer, […] P. Turchin. Preprint. “Mullins, D., D. Hoyer, […] P. Turchin. 2018. “A Systematic Assessment of ‘Axial Age’ Proposals Using Global Comparative Historical Evidence.” American Sociological Review 83(3): 596–626. https://doi.org/10.1177/0003122418772567.
-
-### _Moralizing Religion Dataset_
-
-Download the Moralizing Religion dataset [here](https://seshat-db.com/download_oldcsv/mr_dataset.04.2021.csv/)
-
-Download the Moralizing Religion 'Retake'  dataset [here](https://seshat-db.com/download_oldcsv/mr_replication_dataset.02.2020.csv/)
-
-     _*Archived versions of our moralizing religion data are available by request._ 
-
-Please include the following text in any publication using these data: 
-
-_This research employed data from the Seshat Databank (seshatdatabank.info) under Creative Commons Attribution Non-Commercial (CC By-NC SA) licensing._
-
-And cite: 
-
-- Turchin, P., R. Brennan, T. E. Currie, K. Feeney, P. François, […] H. Whitehouse. 2015. “Seshat: The Global History Databank.” Cliodynamics 6(1): 77–107. https://doi.org/10.21237/C7clio6127917.
-- Turchin, P., H. Whitehouse, J. Larson, et al. 2022. “Explaining the Rise of Moralizing Religions: A Test of Competing Hypotheses Using the Seshat Databank.” Religion Brain & Behavior. doi: 10.1080/2153599X.2022.2065345.
-- Whitehouse et al. 2022. “Testing the Big Gods hypothesis with global historical data: a review and “retake”.” Religion Brain & Behavior. doi: 10.1080/2153599X.2022.2074085
-
-### _Consequences of Crisis Dataset_
-
-Download the Consequences of Crisis dataset [here](https://seshat-db.com/download_oldcsv/CrisisConsequencesData_NavigatingPolycrisis_2023.03.csv/)
-
-Please include the following text in any publication using these data: 
-
-_This research employed data from the Seshat Databank (seshatdatabank.info) under Creative Commons Attribution Non-Commercial (CC By-NC SA) licensing._
-
-And cite: 
-
-- Turchin, P., R. Brennan, T. E. Currie, K. Feeney, P. François, […] H. Whitehouse. 2015. “Seshat: The Global History Databank.” Cliodynamics 6(1): 77–107. https://doi.org/10.21237/C7clio6127917.
-- Hoyer, Daniel, James S Bennett, Samantha Holder, Robert Howard, Jill Levine, Peter Turchin, Jenny Reddish, Majid Benam, Francis Ludlow, and Gary M Feinman. (Forthcoming). “Navigating Polycrisis: Long-Run Socio-Cultural Factors Shape Response to Changing Climate.” _Philosophical Transactions of the Royal Society B_ Special Issue: Climate change adaptation needs a science of culture, edited by Anne C Pisor, J. Stephen Lansing, and Kate Magargal.. [https://doi.org/10.1098/rstb.2022.0402](https://doi.org/10.1098/rstb.2022.0402).
-
-
-## License
-
-CC-BY-NC-SA
-
-Evidence from https://seshat-db.com/downloads_page/ (2024-06-30)
-
-> This research employed data from the Seshat Databank (seshatdatabank.info) under Creative Commons Attribution Non-Commercial (CC By-NC SA) licensing. The Equinox dataset is an openly accessible file stored on Zenodo under the doi: https://doi.org/10.5281/zenodo.6642229.
-
-NB: irony that they refer to a bunch of their datasets as open access but these are NC.
-
-### Confused licensing
-
-Weirdly the Github version of the SeshatDB data https://github.com/seshatdb/Equinox_Data has a CC Zero in [`LICENSE` file](https://github.com/seshatdb/Equinox_Data/blob/ce30ebd92eccff181556861c30b29fc1db99d9b7/LICENSE) but about info on Github page states otherwise ...
-
-![image](https://github.com/datasets/seshat/assets/180658/57a8cbb1-3fb1-4c04-af71-a90d8b2be27a)
+A frozen snapshot of Polaris-2026, taken on 29 December 2026. To rebuild it: `npm install && node scripts/fetch.mjs && node scripts/build.mjs`.
