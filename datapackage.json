@@ -101,7 +101,7 @@
           {
             "name": "variables_coded",
             "type": "integer",
-            "description": "How many of the 160 variables have at least one value for this polity."
+            "description": "How many of the 172 variables have at least one value for this polity."
           },
           {
             "name": "seshat_number",

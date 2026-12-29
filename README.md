@@ -1,4 +1,4 @@
-Around 3000 BCE the largest state in this data, Egypt, had about 1 million people. By 1938 the British Empire had 531 million. Seshat is a project, begun in 2011, in which historians and archaeologists turn what is known about past societies into data that can be compared: how many people, how much land, whether there were judges, coins, cavalry or a belief in hell. This is its Polaris-2026 release, cleaned up: 626 societies and about 54,000 coded values.
+Around 3000 BCE the largest state in this data, Egypt, had about 1 million people. By 1938 the British Empire had 531 million. Seshat is a project, begun in 2011, in which historians and archaeologists turn what is known about past societies into data that can be compared: how many people, how much land, whether there were judges, coins, cavalry or a belief in hell. This is its Polaris-2026 release, cleaned up: 626 societies and about 55,000 coded values.
 
 ## What stands out
 
@@ -11,22 +11,22 @@ Around 3000 BCE the largest state in this data, Egypt, had about 1 million peopl
 
 - `data/polities.csv`: the 626 societies ("polities"), with name, region, and first and last year. Seven have no values yet.
 - `data/observations.csv`: every coded value, one per row: polity, variable, value, how certain it is, and the years it applies to.
-- `data/variables.csv`: the 160 variables, with Seshat's definitions and units.
+- `data/variables.csv`: the 172 variables, with Seshat's definitions and units.
 - `data/crises.csv`: 166 crises, from the fall of Akkad to the 20th century, and which of 21 things happened.
 - `data/polity-scale.csv`: population (people), territory (km²) and largest settlement (people), with one year per estimate, ready to chart.
 - `data/beliefs-by-century.csv` and `data/crisis-consequences.csv`: the numbers behind the second and third charts.
 
-Years are whole numbers and negative years are BCE. In `observations.csv`, no year means the value holds for the whole life of the polity; only 4% of rows have their own year. Number variables have a `number_from` and a `number_to`: usually a low and a high estimate, sometimes the value at the start and end of a period.
+Years are whole numbers and negative years are BCE. In `observations.csv`, no year means the value holds for the whole life of the polity; only 5% of rows have their own year. Number variables have a `number_from` and a `number_to`: usually a low and a high estimate, sometimes the value at the start and end of a period.
 
 ## Caveats
 
 - **Some answers are both "present" and "absent".** Where experts disagree (`is_disputed`) or the evidence allows either (`is_uncertain`), Seshat gives both, so the same society and variable has two rows. There are 260 such pairs covering a society's whole life, all but two of them marked. Read each as one unsettled answer, and filter on those two columns before counting.
 - **Shares leave out "unknown".** In 500 BCE, belief in punishment after death is known for 9 societies and unknown for 7; in 1000 CE, for 30 and 9. The mix of societies also changes from date to date. The counts are in `beliefs-by-century.csv`.
 - **This is not a random sample of history.** Seshat began with 30 areas around the world, later 35, and has added others since. Shares are of the societies coded, not of all societies.
-- **Estimates can be very wide.** The Maurya Empire's population is given as 15.5 to 181 million. The first chart uses the middle of each range, and where Seshat gives no date it uses the middle of the polity's life. Some dated values (44 rows) start more than a year outside the dates given for their society.
+- **Estimates can be very wide.** The Maurya Empire's population is given as 15.5 to 181 million. The first chart uses the middle of each range, and where Seshat gives no date it uses the middle of the polity's life. Some dated values (49 rows) start more than a year outside the dates given for their society.
 - **How societies are coded is debated.** A 2019 paper in *Nature* on moralizing gods that used Seshat data was [retracted in 2021](https://doi.org/10.1038/s41586-021-03656-3) after criticism of how missing evidence had been treated. "Unknown" and "absent" are kept apart here.
-- **What we changed.** We left out 2,078 rows with no value and 186 exact repeats, and spelled out Seshat's codes (P, IA, SU) as words. We corrected one figure, the Habsburg territory in 1790, to match Seshat's live database (673,397 km², not 673,396,908). New York's population in 1880 (11,911,608) is also clearly wrong, but Seshat still gives it, so it is kept and marked in `polity-scale.csv`.
-- **What we left out.** Human sacrifice and luxury goods (1,547 rows) are in the Polaris-2026 file, but Seshat's codebook marks them as private, and its terms do not allow private data to be republished.
+- **What we changed.** We left out 2,085 rows with no value and 187 exact repeats, and spelled out Seshat's codes (P, IA, SU) as words. We corrected one figure, the Habsburg territory in 1790, to match Seshat's live database (673,397 km², not 673,396,908). New York's population in 1880 (11,911,608) is also clearly wrong, but Seshat still gives it, so it is kept and marked in `polity-scale.csv`.
+- **Twelve variables carry mixed signals from Seshat.** Human sacrifice and 11 kinds of luxury goods (1,539 rows) are in the public Polaris-2026 file, but Seshat's online codebook marks them as private. We follow the public file and have not confirmed this with Seshat.
 
 ## Source and licence
 

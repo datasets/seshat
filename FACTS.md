@@ -9,3 +9,5 @@
 `node scripts/facts.mjs` recomputes most of the numbers quoted on the page.
 
 The same reviewer rechecked the corrected version (commit 7643c80) the same day: pass.
+
+After that recheck, human sacrifice and luxury goods (1,539 rows, 12 variables), which had been left out, were added at the publisher's decision. Checked by the builder, not the reviewer: every earlier observation is unchanged, the data behind the three charts is identical, and all 57,465 source rows are accounted for (55,193 kept, 2,085 with no value, 187 exact repeats).

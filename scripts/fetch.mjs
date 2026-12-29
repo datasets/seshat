@@ -1,6 +1,6 @@
 // Downloads the sources into archive/.
 // 1. Polaris2026.xlsx, Seshat's public data release, from a pinned commit (checked by SHA-256).
-//    Not committed here: it holds variables Seshat's codebook marks "private" (see WITHHELD in build.mjs).
+//    Not committed: anyone can fetch the same file, and the hash proves it.
 // 2. codebook.json (definitions) and crisis-names.json, from the public Seshat API.
 //    Committed, because the API changes. Refetched only with --refresh.
 // Licence: CC BY-SA 4.0 (https://seshat-db.com/terms/current/, sections 5 and 6), read 2026-12-29.
@@ -39,7 +39,8 @@ checkXlsx(xlsx);
 if (process.argv.includes("--refresh") || !existsSync(new URL("archive/codebook.json", root))) {
   const [vars, sections, crises] = await Promise.all(["core/variable-hierarchies", "core/sections", "crisisdb/crisis-consequences"].map(pages));
   const sec = new Map(sections.map((s) => [s.id, s]));
-  save("codebook.json", vars.filter((v) => v.who_can_access !== "private").map((v) => ({
+  // Two crisis tables are marked private and are not in the Polaris file, so their entries are not needed.
+  save("codebook.json", vars.filter((v) => !["power_transition", "instability_event"].includes(v.canonical_name)).map((v) => ({
     name: v.canonical_name, label: v.name, access: v.who_can_access, type: v.data_type, unit: v.data_unit,
     group: sec.get(v.section)?.seshat_db_section, category: sec.get(v.section)?.name, definition: v.explanation, endpoint: v.api_endpoint,
   })));

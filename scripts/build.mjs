@@ -45,11 +45,14 @@ const CODES = {
   "suspected unknown": ["unknown", "suspected"], "inferred absent": ["absent", "inferred"],
 };
 const NOT_CODED = new Set(["", "uncoded", "Uncoded", "NO_VALUE_ON_WIKI"]);
-// Seshat's terms bar republishing "private" data and its codebook marks these as private,
-// although the public Polaris file includes them. Left out until Seshat says otherwise.
-const WITHHELD_SHEET = "Luxury goods";
-const WITHHELD = new Set(["human_sacrifice"]);
-const CODEBOOK_NAME = { sync_rel_pra_ind_beli: "syncretism_of_religious_practices_at_the_level_of_individual_believers" };
+// Marked "private" in Seshat's codebook although its public Polaris file includes them. Published here
+// because the release file does (Rufus Pollock's decision, 2026-12-29); to be checked with Seshat.
+const MARKED_PRIVATE = (v) => v === "human_sacrifice" || varDefs.get(v)?.sheet_name === "Luxury goods";
+const CODEBOOK_NAME = {
+  lux_precious_metal: "luxury:precious_metal", lux_precious_stone: "luxury:precious_stone", lux_fine_ceramic_wares: "luxury:fine_ceramic_wares",
+  lux_statuary: "luxury:statuary", luxury_drink_alcohol: "luxury:luxury_drink/alcohol",
+  sync_rel_pra_ind_beli: "syncretism_of_religious_practices_at_the_level_of_individual_believers",
+};
 const UNITS = {
   polity_population: "people", population_of_the_largest_settlement: "people", polity_territory: "km2",
   polity_scale_of_supracultural_interaction: "km2", largest_communication_distance: "km",
@@ -71,24 +74,27 @@ assert(P.size === polities.length, "polity_id not unique");
 for (const p of polities) assert(+p.start_year <= +p.end_year, `${p.polity_id}: dates reversed`);
 
 // ---- observations ------------------------------------------------------
-const codebook = new Map(json("archive/codebook.json").filter((v) => v.access !== "private").map((v) => [v.name, v]));
+// Two variables are called precious_metal (money, and luxury goods), so luxury goods get their own prefix.
+const cbKey = (v) => (v.category === "Luxury Goods" ? `luxury:${v.name}` : v.name);
+const cbRows = json("archive/codebook.json");
+const codebook = new Map(cbRows.map((v) => [cbKey(v), v]));
+assert(codebook.size === cbRows.length, "two codebook entries share a name");
+const entry = (v) => codebook.get(CODEBOOK_NAME[v] ?? v) ?? (varDefs.get(v)?.sheet_name === "Luxury goods" ? codebook.get(`luxury:${v}`) : undefined);
 const varDefs = new Map(sheet("Variables", ["variable_name", "section", "sheet_name"]).map((v) => [v.variable_name, v]));
 const H = ["seshat_region", "polity_number", "polity_id", "section", "variable_name", "value_from", "value_to", "year_from", "year_to", "is_disputed", "is_uncertain"];
-const stats = { read: 0, withheld: 0, not_coded: 0, duplicate: 0, fixed: 0 };
+const stats = { read: 0, not_coded: 0, duplicate: 0, fixed: 0 };
 const obs = [], seen = new Set();
-stats.withheld += sheet(WITHHELD_SHEET, H).length;
-stats.read += stats.withheld;
 const flag = (s) => (s === "" ? "" : ["true", "1"].includes(s.toLowerCase()) ? "true" : "false");
 const int = (s, what) => { assert(s === "" || /^-?\d+$/.test(s), `not a whole number: ${what} ${s}`); return s; };
-for (const name of ["General", "Social complexity", "Warfare", "Religion"]) {
+for (const name of ["General", "Social complexity", "Warfare", "Religion", "Luxury goods"]) {
   for (const r of sheet(name, H)) {
     stats.read++;
     const v = r.variable_name, id = r.polity_id;
-    if (WITHHELD.has(v)) { stats.withheld++; continue; }
     if (NOT_CODED.has(r.value_from)) { stats.not_coded++; continue; }
     assert(P.has(id), `unknown polity ${id}`);
-    const cb = codebook.get(CODEBOOK_NAME[v] ?? v);
-    assert(cb, `no public codebook entry: ${v}`);
+    const cb = entry(v);
+    assert(cb, `no codebook entry: ${v}`);
+    assert(cb.access !== "private" || MARKED_PRIVATE(v), `newly private: ${v}`);
     const o = { polity_id: id, variable: v, value: "", certainty: "", number_from: "", number_to: "", year_from: int(r.year_from, v), year_to: int(r.year_to, v), is_disputed: flag(r.is_disputed), is_uncertain: flag(r.is_uncertain) };
     if (cb.type === "RANGE") {
       const fix = FIX[`${id}|${v}|${r.value_from}`];
@@ -108,7 +114,7 @@ for (const name of ["General", "Social complexity", "Warfare", "Religion"]) {
   }
 }
 assert(stats.fixed === Object.keys(FIX).length, "a correction no longer applies");
-assert(stats.read === obs.length + stats.withheld + stats.not_coded + stats.duplicate, "rows unaccounted for");
+assert(stats.read === obs.length + stats.not_coded + stats.duplicate, "rows unaccounted for");
 const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
 const varOrder = [...varDefs.keys()];
 obs.sort((a, b) => cmp(a.polity_id, b.polity_id) || varOrder.indexOf(a.variable) - varOrder.indexOf(b.variable) || (+a.year_from || -1e6) - (+b.year_from || -1e6) || cmp(JSON.stringify(a), JSON.stringify(b)));
@@ -117,7 +123,7 @@ const observations = obs.map((o, i) => ({ row_id: i + 1, ...o }));
 // ---- variables ---------------------------------------------------------
 const byVar = Map.groupBy(obs, (o) => o.variable);
 const variables = [...byVar].map(([v, rows]) => {
-  const cb = codebook.get(CODEBOOK_NAME[v] ?? v);
+  const cb = entry(v);
   return {
     variable: v, label: clean(cb.label), group: clean(cb.group), category: clean(cb.category).replace("Religios", "Religious"),
     value_type: cb.type === "RANGE" ? "number" : cb.type === "A/P/U/~" ? "code" : "text", unit: UNITS[v] ?? "",
