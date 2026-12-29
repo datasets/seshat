@@ -7,6 +7,10 @@ Around 3000 BCE the largest state in this data, Egypt, had about 1 million peopl
 - **Half of the crises involved civil war.** Of 159 crises where the answer is known, 84 did. Population collapse was rare: 7 of 165. The Hundred Years' War and the Russian Revolution had the most consequences, 12 each of the 19 that count events.
 - **Much is not known, and Seshat says so.** One value in seven is coded "unknown".
 
+## Stories from this data
+
+- [Seshat: the history of 626 societies, as data](https://datahub.io/blog/seshat-global-history): Highlights from the data in three charts: how big states got, when belief in punishment after death spread, and what happened in 166 crises.
+
 ## Data
 
 - `data/polities.csv`: the 626 societies ("polities"), with name, region, and first and last year. Seven have no values yet.
