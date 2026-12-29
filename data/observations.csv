@@ -2500,7 +2500,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 2499,cn_hmong_1,polity_degree_of_centralization,quasi-polity,,,,,,false,false
 2500,cn_hmong_1,polity_suprapolity_relations,vassalage,,,,,,false,false
 2501,cn_hmong_1,polity_utm_zone,48 R,,,,,,false,false
-2502,cn_hmong_1,polity_capital,suspected unknown,,,,,,false,false
+2502,cn_hmong_1,polity_capital,unknown,suspected,,,,,false,false
 2503,cn_hmong_1,polity_language,Chuanqiandian,,,,,,false,false
 2504,cn_hmong_1,polity_language,Hmong-Mien,,,,,,false,false
 2505,cn_hmong_1,polity_language,Hmongic,,,,,,false,false
@@ -5374,7 +5374,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 5373,co_neguanje,polity_degree_of_centralization,quasi-polity,,,,,,false,false
 5374,co_neguanje,polity_suprapolity_relations,unknown,suspected,,,,,false,false
 5375,co_neguanje,polity_utm_zone,18 P,,,,,,false,false
-5376,co_neguanje,polity_capital,suspected unknown,,,,,,false,false
+5376,co_neguanje,polity_capital,unknown,suspected,,,,,false,false
 5377,co_neguanje,polity_linguistic_family,Chibcha,,,,,,false,false
 5378,co_neguanje,polity_relationship_to_preceding_entity,continuity,,,,,,false,false
 5379,co_neguanje,polity_preceding_entity,Malambo,,,,,,false,false
@@ -21863,9 +21863,9 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 21862,iq_ubaid,polity_degree_of_centralization,unknown,suspected,,,,,false,false
 21863,iq_ubaid,polity_suprapolity_relations,unknown,suspected,,,,,false,false
 21864,iq_ubaid,polity_utm_zone,38 S,,,,,,false,false
-21865,iq_ubaid,polity_capital,suspected unknown,,,,,,false,false
+21865,iq_ubaid,polity_capital,unknown,suspected,,,,,false,false
 21866,iq_ubaid,polity_language,unknown,suspected,,,,,false,false
-21867,iq_ubaid,polity_linguistic_family,suspected unknown,,,,,,false,false
+21867,iq_ubaid,polity_linguistic_family,unknown,suspected,,,,,false,false
 21868,iq_ubaid,polity_relationship_to_preceding_entity,continuity,,,,,,false,false
 21869,iq_ubaid,polity_preceding_entity,Samarra and Halaf culture,,,,,,false,false
 21870,iq_ubaid,polity_succeeding_entity,Uruk culture,,,,,,false,false
@@ -22089,8 +22089,8 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 22088,iq_uruk,polity_suprapolity_relations,unknown,suspected,,,,,false,false
 22089,iq_uruk,polity_utm_zone,38 S,,,,,,false,false
 22090,iq_uruk,polity_language,unknown,suspected,,,,,false,false
-22091,iq_uruk,polity_linguistic_family,suspected unknown,,,,,,false,false
-22092,iq_uruk,polity_relationship_to_preceding_entity,suspected unknown,,,,,,false,false
+22091,iq_uruk,polity_linguistic_family,unknown,suspected,,,,,false,false
+22092,iq_uruk,polity_relationship_to_preceding_entity,unknown,suspected,,,,,false,false
 22093,iq_uruk,polity_preceding_entity,Ubaid,,,,,,false,false
 22094,iq_uruk,polity_succeeding_entity,Early Dynastic Sumer,,,,,,false,false
 22095,iq_uruk,polity_supracultural_entity,unknown,suspected,,,,,false,false
@@ -29187,7 +29187,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 29186,jp_jomon_1,polity_alternative_name,Senpukuji,,,,,,false,false
 29187,jp_jomon_1,polity_degree_of_centralization,quasi-polity,,,,,,false,false
 29188,jp_jomon_1,polity_utm_zone,53 S,,,,,,false,false
-29189,jp_jomon_1,polity_capital,inferred absent,,,,,,false,false
+29189,jp_jomon_1,polity_capital,absent,inferred,,,,,false,false
 29190,jp_jomon_1,polity_preceding_entity,Soso-ki,,,,,,false,false
 29191,jp_jomon_1,polity_succeeding_entity,Japan - Initial Jomon,,,,,,false,false
 29192,jp_jomon_1,settlement_hierarchy,,,1,1,,,false,false
@@ -29290,7 +29290,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 29289,jp_jomon_2,polity_alternative_name,Natsushima,,,,,,false,false
 29290,jp_jomon_2,polity_degree_of_centralization,quasi-polity,,,,,,false,false
 29291,jp_jomon_2,polity_utm_zone,53 S,,,,,,false,false
-29292,jp_jomon_2,polity_capital,inferred absent,,,,,,false,false
+29292,jp_jomon_2,polity_capital,absent,inferred,,,,,false,false
 29293,jp_jomon_2,polity_relationship_to_preceding_entity,continuity,,,,,,false,false
 29294,jp_jomon_2,polity_preceding_entity,Incipient Jomon,,,,,,false,false
 29295,jp_jomon_2,polity_succeeding_entity,Early Jomon,,,,,,false,false
@@ -32532,11 +32532,11 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 32531,ml_jenne_jeno_1,polity_degree_of_centralization,quasi-polity,,,,,,false,false
 32532,ml_jenne_jeno_1,polity_suprapolity_relations,unknown,suspected,,,,,false,false
 32533,ml_jenne_jeno_1,polity_utm_zone,30 P,,,,,,false,false
-32534,ml_jenne_jeno_1,polity_capital,suspected unknown,,,,,,false,false
+32534,ml_jenne_jeno_1,polity_capital,unknown,suspected,,,,,false,false
 32535,ml_jenne_jeno_1,polity_language,unknown,suspected,,,,,false,false
-32536,ml_jenne_jeno_1,polity_linguistic_family,suspected unknown,,,,,,false,false
-32537,ml_jenne_jeno_1,polity_relationship_to_preceding_entity,suspected unknown,,,,,,false,false
-32538,ml_jenne_jeno_1,polity_preceding_entity,suspected unknown,,,,,,false,false
+32536,ml_jenne_jeno_1,polity_linguistic_family,unknown,suspected,,,,,false,false
+32537,ml_jenne_jeno_1,polity_relationship_to_preceding_entity,unknown,suspected,,,,,false,false
+32538,ml_jenne_jeno_1,polity_preceding_entity,unknown,suspected,,,,,false,false
 32539,ml_jenne_jeno_1,polity_succeeding_entity,Jenne-jeno II,,,,,,false,false
 32540,ml_jenne_jeno_1,polity_supracultural_entity,Sahel Tell Culture,,,,,,false,false
 32541,ml_jenne_jeno_1,polity_scale_of_supracultural_interaction,,,1500000,2500000,,,false,false
@@ -33179,8 +33179,8 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 33178,ml_segou_k,polity_capital,Segou,,,,,,false,false
 33179,ml_segou_k,polity_language,Bambara,,,,,,false,false
 33180,ml_segou_k,polity_linguistic_family,Mande,,,,,,false,false
-33181,ml_segou_k,polity_relationship_to_preceding_entity,suspected unknown,,,,,,false,false
-33182,ml_segou_k,polity_preceding_entity,suspected unknown,,,,,,false,false
+33181,ml_segou_k,polity_relationship_to_preceding_entity,unknown,suspected,,,,,false,false
+33182,ml_segou_k,polity_preceding_entity,unknown,suspected,,,,,false,false
 33183,ml_segou_k,polity_succeeding_entity,Bamana Empire,,,,,,false,false
 33184,ml_segou_k,polity_territory,,,200000,300000,,,false,false
 33185,ml_segou_k,polity_population,,,1500000,2500000,,,false,false
@@ -39328,7 +39328,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 39327,pe_cuzco_1,polity_utm_zone,19 L,,,,,,false,false
 39328,pe_cuzco_1,polity_capital,Wimpillay,,,,,,false,false
 39329,pe_cuzco_1,polity_language,unknown,suspected,,,,,false,false
-39330,pe_cuzco_1,polity_linguistic_family,suspected unknown,,,,,,false,false
+39330,pe_cuzco_1,polity_linguistic_family,unknown,suspected,,,,,false,false
 39331,pe_cuzco_1,polity_language_genus,unknown,suspected,,,,,false,false
 39332,pe_cuzco_1,polity_religion_family,unknown,suspected,,,,,false,false
 39333,pe_cuzco_1,polity_relationship_to_preceding_entity,continuity,,,,,,false,false
@@ -39449,7 +39449,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 39448,pe_cuzco_2,polity_utm_zone,19 L,,,,,,false,false
 39449,pe_cuzco_2,polity_capital,Cuzco,,,,,,false,false
 39450,pe_cuzco_2,polity_language,unknown,suspected,,,,,false,false
-39451,pe_cuzco_2,polity_linguistic_family,suspected unknown,,,,,,false,false
+39451,pe_cuzco_2,polity_linguistic_family,unknown,suspected,,,,,false,false
 39452,pe_cuzco_2,polity_language_genus,unknown,suspected,,,,,false,false
 39453,pe_cuzco_2,polity_religion_family,unknown,suspected,,,,,false,false
 39454,pe_cuzco_2,polity_relationship_to_preceding_entity,continuity,,,,,,false,false
@@ -39572,7 +39572,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 39571,pe_cuzco_3,polity_utm_zone,19 L,,,,,,false,false
 39572,pe_cuzco_3,polity_capital,Cuzco,,,,,,false,false
 39573,pe_cuzco_3,polity_language,unknown,suspected,,,,,false,false
-39574,pe_cuzco_3,polity_linguistic_family,suspected unknown,,,,,,false,false
+39574,pe_cuzco_3,polity_linguistic_family,unknown,suspected,,,,,false,false
 39575,pe_cuzco_3,polity_language_genus,unknown,suspected,,,,,false,false
 39576,pe_cuzco_3,polity_religion_family,unknown,suspected,,,,,false,false
 39577,pe_cuzco_3,polity_relationship_to_preceding_entity,continuity,,,,,,false,false
@@ -42636,7 +42636,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 42635,rw_bugesera_k,polity_suprapolity_relations,none,,,,,,false,false
 42636,rw_bugesera_k,polity_utm_zone,36 S,,,,,,false,false
 42637,rw_bugesera_k,polity_linguistic_family,Niger-Congo,,,,,,false,false
-42638,rw_bugesera_k,polity_relationship_to_preceding_entity,suspected unknown,,,,,,false,false
+42638,rw_bugesera_k,polity_relationship_to_preceding_entity,unknown,suspected,,,,,false,false
 42639,rw_bugesera_k,polity_preceding_entity,unknown,suspected,,,,,false,false
 42640,rw_bugesera_k,polity_succeeding_entity,Early Niynginya,,,,,,false,false
 42641,rw_bugesera_k,polity_supracultural_entity,East African Interlacustrine States,,,,,,false,true
@@ -42673,7 +42673,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 42672,rw_gisaka_k,polity_suprapolity_relations,none,,,,,,false,false
 42673,rw_gisaka_k,polity_utm_zone,36 S,,,,,,false,false
 42674,rw_gisaka_k,polity_linguistic_family,Niger-Congo,,,,,,false,false
-42675,rw_gisaka_k,polity_relationship_to_preceding_entity,suspected unknown,,,,,,false,false
+42675,rw_gisaka_k,polity_relationship_to_preceding_entity,unknown,suspected,,,,,false,false
 42676,rw_gisaka_k,polity_preceding_entity,unknown,suspected,,,,,false,false
 42677,rw_gisaka_k,polity_succeeding_entity,Early Niynginya,,,,,,false,false
 42678,rw_gisaka_k,polity_supracultural_entity,East African Interlacustrine States,,,,,,false,true
@@ -42710,7 +42710,7 @@ row_id,polity_id,variable,value,certainty,number_from,number_to,year_from,year_t
 42709,rw_mubari_k,polity_suprapolity_relations,none,,,,,,false,false
 42710,rw_mubari_k,polity_utm_zone,36 S,,,,,,false,false
 42711,rw_mubari_k,polity_linguistic_family,Niger-Congo,,,,,,false,false
-42712,rw_mubari_k,polity_relationship_to_preceding_entity,suspected unknown,,,,,,false,false
+42712,rw_mubari_k,polity_relationship_to_preceding_entity,unknown,suspected,,,,,false,false
 42713,rw_mubari_k,polity_preceding_entity,unknown,suspected,,,,,false,false
 42714,rw_mubari_k,polity_supracultural_entity,East African Interlacustrine States,,,,,,false,true
 42715,rw_mubari_k,polity_religious_tradition,Cwezi-Kubandwa Religion,,,,,,false,false

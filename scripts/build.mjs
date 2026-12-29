@@ -1,5 +1,6 @@
 // archive/ -> data/*.csv. Run: npm install && node scripts/fetch.mjs && node scripts/build.mjs
 import ExcelJS from "exceljs";
+import { checkXlsx } from "./source.mjs";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url);
@@ -14,6 +15,7 @@ const clean = (v) => {
 const ENT = { "&nbsp;": " ", "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'" };
 const plain = (v) => clean(clean(v).replace(/<[^>]+>/g, " ").replace(/&(nbsp|amp|lt|gt|quot|#39);/g, (e) => ENT[e]));
 
+checkXlsx(new URL("archive/Polaris2026.xlsx", root));
 const wb = new ExcelJS.Workbook();
 await wb.xlsx.readFile(new URL("archive/Polaris2026.xlsx", root).pathname);
 const sheet = (name, header) => {
@@ -40,6 +42,7 @@ const CODES = {
   // Seshat's export spells these out for some religion variables and drops the certainty.
   present: ["present", ""], absent: ["absent", ""], unknown: ["unknown", ""],
   DIS: ["disputed", ""],
+  "suspected unknown": ["unknown", "suspected"], "inferred absent": ["absent", "inferred"],
 };
 const NOT_CODED = new Set(["", "uncoded", "Uncoded", "NO_VALUE_ON_WIKI"]);
 // Seshat's terms bar republishing "private" data and its codebook marks these as private,
@@ -169,24 +172,25 @@ assert(scale.filter((r) => r.issue).length === Object.keys(DOUBT).length, "a fla
 // A change during the period counts as present. "Unknown" is left out of the share.
 const YES = new Set(["present", "absent_to_present", "present_to_absent"]);
 const share = (variable, year) => {
-  const yes = new Set(), no = new Set();
+  const yes = new Set(), no = new Set(), all = new Set();
   for (const o of byVar.get(variable)) {
     const p = P.get(o.polity_id);
     const a = +(o.year_from || p.start_year), b = +(o.year_to || o.year_from || p.end_year);
     if (a > year || b < year) continue;
+    all.add(o.polity_id);
     if (YES.has(o.value)) yes.add(o.polity_id); else if (o.value === "absent") no.add(o.polity_id);
   }
   for (const id of yes) no.delete(id);
   const n = yes.size + no.size;
-  return [n, n ? Math.round((1000 * yes.size) / n) / 10 : ""];
+  return [n, n ? Math.round((1000 * yes.size) / n) / 10 : "", all.size - n];
 };
 const beliefs = [];
 for (let y = -1500; y <= 1750; y += 250) {
   const year = y === 0 ? 1 : y;
-  const [an, any] = share("moralizing_supernatural_punishment_and_reward", year);
-  const [bn, after] = share("moralizing_enforcement_in_afterlife", year);
-  const [cn, primary] = share("moralizing_supernatural_concern_is_primary", year);
-  beliefs.push({ year, any_punishment_pct: any, any_punishment_polities: an, after_death_pct: after, after_death_polities: bn, main_concern_pct: primary, main_concern_polities: cn });
+  const [an, any, au] = share("moralizing_supernatural_punishment_and_reward", year);
+  const [bn, after, bu] = share("moralizing_enforcement_in_afterlife", year);
+  const [cn, primary, cu] = share("moralizing_supernatural_concern_is_primary", year);
+  beliefs.push({ year, any_punishment_pct: any, any_punishment_polities: an, any_punishment_unknown: au, after_death_pct: after, after_death_polities: bn, after_death_unknown: bu, main_concern_pct: primary, main_concern_polities: cn, main_concern_unknown: cu });
 }
 
 // ---- write -------------------------------------------------------------

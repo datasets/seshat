@@ -80,7 +80,7 @@
           {
             "name": "home_area",
             "type": "string",
-            "description": "Seshat's natural geographic area, such as Latium or the Kachi Plain, for polities in its original 35-area sample. Empty for the rest."
+            "description": "Seshat's natural geographic area, such as Latium or the Kachi Plain, for polities in its core sample of 35 areas. Empty for the rest."
           },
           {
             "name": "start_year",
@@ -117,8 +117,8 @@
     {
       "name": "observations",
       "path": "data/observations.csv",
-      "title": "Every coded fact",
-      "description": "One row per fact: a polity, a variable, its value, and the years it applies to if they differ from the polity as a whole.",
+      "title": "Every coded value",
+      "description": "One row per coded value: a polity, a variable, its value, and the years it applies to if they differ from the polity as a whole. Where Seshat is unsure or experts disagree, the same polity and variable can have both a present and an absent row.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -156,7 +156,7 @@
           {
             "name": "certainty",
             "type": "string",
-            "description": "How sure Seshat is of a code: confident, inferred (from indirect evidence) or suspected. Empty for text and numbers, and where the source file does not say, which includes nearly all the moralizing religion variables.",
+            "description": "How sure Seshat is of a code: confident, inferred (from indirect evidence) or suspected. Empty for text and numbers, and where the source file does not say, which includes nearly all the moralizing religion variables. It describes the single row: check is_disputed and is_uncertain too.",
             "constraints": {
               "enum": [
                 "confident",
@@ -188,12 +188,12 @@
           {
             "name": "is_disputed",
             "type": "boolean",
-            "description": "Seshat marks the value as disputed among experts."
+            "description": "Experts disagree. A present row and an absent row for the same polity, variable and years, both marked disputed, are two sides of one judgement, not two facts."
           },
           {
             "name": "is_uncertain",
             "type": "boolean",
-            "description": "Seshat marks the value as uncertain."
+            "description": "Seshat cannot settle the value. A present row and an absent row for the same polity, variable and years, both marked uncertain, mean it could be either."
           }
         ],
         "primaryKey": [
@@ -813,8 +813,8 @@
     {
       "name": "beliefs-by-century",
       "path": "data/beliefs-by-century.csv",
-      "title": "Belief in gods that punish wrongdoing, 1500 BCE to 1750 CE",
-      "description": "Share of polities with each belief, every 250 years.",
+      "title": "Belief in supernatural punishment of wrongdoing, 1500 BCE to 1750 CE",
+      "description": "Share of polities with each belief, every 250 years, among those where the answer is known.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -831,12 +831,17 @@
           {
             "name": "any_punishment_pct",
             "type": "number",
-            "description": "Percent with a belief that gods or other supernatural forces punish or reward moral behaviour."
+            "description": "Percent with a belief that gods, spirits or impersonal forces such as karma punish or reward moral behaviour."
           },
           {
             "name": "any_punishment_polities",
             "type": "integer",
-            "description": "Polities behind that percentage."
+            "description": "Polities where the answer is known: the base of that percentage."
+          },
+          {
+            "name": "any_punishment_unknown",
+            "type": "integer",
+            "description": "Polities coded unknown at that date, left out of the percentage."
           },
           {
             "name": "after_death_pct",
@@ -846,7 +851,12 @@
           {
             "name": "after_death_polities",
             "type": "integer",
-            "description": "Polities behind that percentage."
+            "description": "Polities where the answer is known: the base of that percentage."
+          },
+          {
+            "name": "after_death_unknown",
+            "type": "integer",
+            "description": "Polities coded unknown at that date, left out of the percentage."
           },
           {
             "name": "main_concern_pct",
@@ -856,7 +866,12 @@
           {
             "name": "main_concern_polities",
             "type": "integer",
-            "description": "Polities behind that percentage."
+            "description": "Polities where the answer is known: the base of that percentage."
+          },
+          {
+            "name": "main_concern_unknown",
+            "type": "integer",
+            "description": "Polities coded unknown at that date, left out of the percentage."
           }
         ],
         "primaryKey": [
@@ -913,7 +928,7 @@
     {
       "name": "largest-states",
       "title": "The largest states grew from about a million people to over 500 million in 5,000 years",
-      "description": "Each dot is one estimate of a past state's population since 4000 BCE. Egypt had about 1 million people around 3000 BCE and the Roman Empire 55 to 70 million in 200 CE. Qing China had about 295 million in 1800 and the British Empire 531 million in 1938, colonies included. The scale is logarithmic: each step up is ten times more people.",
+      "description": "Each dot is one estimate of a past society's population since 4000 BCE. Egypt had about 1 million people around 3000 BCE and the Roman Empire 55 to 70 million in 200 CE. The British Empire had 531 million in 1938, colonies included. The Maurya dot is the middle of a very wide range, 15.5 to 181 million. Each step up is ten times more people.",
       "resourceName": "polity-scale",
       "specType": "plot",
       "spec": {
@@ -931,7 +946,7 @@
           "type": "log",
           "tickFormat": "~s",
           "domain": [
-            50,
+            20,
             900000000
           ],
           "grid": true
@@ -974,8 +989,23 @@
             "x": "year",
             "y": "value",
             "text": "label",
-            "dy": -14,
+            "dy": -10,
             "textAnchor": "end",
+            "staticData": [
+              {
+                "year": -255,
+                "value": 98250000,
+                "label": "Maurya (India)"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "dy": -12,
+            "textAnchor": "start",
             "staticData": [
               {
                 "year": 200,
@@ -1004,8 +1034,8 @@
     },
     {
       "name": "punishment-after-death",
-      "title": "Belief that wrongdoing is punished after death spread from one society in nine to four in five",
-      "description": "Share of coded societies in each period. Belief that the supernatural punishes wrongdoing was common all along (grey). Belief that the punishment comes after death (black) went from 11% in 500 BCE to 80% in 1000 CE. The early figures are thin: 9 societies in 500 BCE, 30 in 1000 CE. Ancient Egypt held the belief throughout.",
+      "title": "Belief in punishment after death went from one society in nine in 500 BCE to four in five by 1000 CE",
+      "description": "Share of societies where the answer is known. Most believed that the supernatural punishes wrongdoing at every date shown (grey). Punishment after death (black) went from 11% in 500 BCE to 80% in 1000 CE, then 72% in 1750 as the mix of societies changed. The early figures are thin: 9 societies known and 7 unknown in 500 BCE.",
       "resourceName": "beliefs-by-century",
       "specType": "plot",
       "spec": {
@@ -1015,7 +1045,7 @@
           "tickFormat": "d"
         },
         "y": {
-          "label": "Percent of coded societies",
+          "label": "Percent of societies where known",
           "tickFormat": "d",
           "domain": [
             0,
@@ -1072,11 +1102,11 @@
     {
       "name": "what-crises-bring",
       "title": "Half of the crises involved civil war; one in 25 a population collapse",
-      "description": "What happened in 166 crises from 2200 BCE to the 20th century, as a percent of those where the answer is known. Civil war came with 53%, an uprising with 49% and the ruler's removal with 48%. Reforms were rare: voting rights changed in 3%, public services in 3%. Seshat chose the crises, so this is not a random sample.",
+      "description": "What happened in 166 crises from 2200 BCE to the 20th century, as a percent of those where the answer is known. Civil war came with 53%, an uprising with 49% and the ruler's removal with 48%. Reforms were rare: voting rights changed in 3%, public services in 3%. Seshat chose the crises, so this is not a random sample. Outcomes under 4% are not drawn.",
       "resourceName": "crisis-consequences",
       "specType": "plot",
       "spec": {
-        "height": 560,
+        "height": 460,
         "marginLeft": 165,
         "x": {
           "label": "Percent of crises where known",
@@ -1105,6 +1135,12 @@
             "text": "pct_of_known",
             "dx": 6,
             "textAnchor": "start"
+          }
+        ],
+        "filter": [
+          {
+            "field": "pct_of_known",
+            "gte": 4
           }
         ]
       }

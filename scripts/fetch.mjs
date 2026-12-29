@@ -4,11 +4,10 @@
 // 2. codebook.json (definitions) and crisis-names.json, from the public Seshat API.
 //    Committed, because the API changes. Refetched only with --refresh.
 // Licence: CC BY-SA 4.0 (https://seshat-db.com/terms/current/, sections 5 and 6), read 2026-12-29.
-import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { checkXlsx } from "./source.mjs";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 
 const COMMIT = "55ca5fbc2b563ddbbc1a3413071d4bd243d0a5fa";
-const SHA256 = "cf60c9f76eeda6db545521831a9201e65c64d2b74d4aeb55445cd2b564456c41";
 const XLSX = `https://raw.githubusercontent.com/Seshat-Global-History-Databank/build_polaris_dataset/${COMMIT}/Polaris2026.xlsx`;
 const API = "https://seshat-db.com/api";
 const root = new URL("../", import.meta.url);
@@ -35,8 +34,7 @@ const save = (name, value) => writeFileSync(new URL(`archive/${name}`, root), JS
 mkdirSync(new URL("archive/", root), { recursive: true });
 const xlsx = new URL("archive/Polaris2026.xlsx", root);
 if (!existsSync(xlsx)) writeFileSync(xlsx, Buffer.from(await (await get(XLSX)).arrayBuffer()));
-const sha = createHash("sha256").update(readFileSync(xlsx)).digest("hex");
-if (sha !== SHA256) throw new Error(`Polaris2026.xlsx: unexpected SHA-256 ${sha}`);
+checkXlsx(xlsx);
 
 if (process.argv.includes("--refresh") || !existsSync(new URL("archive/codebook.json", root))) {
   const [vars, sections, crises] = await Promise.all(["core/variable-hierarchies", "core/sections", "crisisdb/crisis-consequences"].map(pages));
