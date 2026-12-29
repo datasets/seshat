@@ -156,7 +156,7 @@
           {
             "name": "certainty",
             "type": "string",
-            "description": "How sure Seshat is of a code: confident, inferred (from indirect evidence) or suspected. Empty for text and numbers, and where the source file does not say, which includes nearly all the moralizing religion variables. It describes the single row: check is_disputed and is_uncertain too.",
+            "description": "How sure Seshat is of a code: confident, inferred (from indirect evidence) or suspected. Empty for numbers and most text, and where the source file does not say, which includes nearly all the moralizing religion variables. It describes the single row: check is_disputed and is_uncertain too.",
             "constraints": {
               "enum": [
                 "confident",

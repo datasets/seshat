@@ -7,3 +7,5 @@
 - Also changed: the build now refuses any file but the pinned release; 22 leftover codes were mapped.
 
 `node scripts/facts.mjs` recomputes most of the numbers quoted on the page.
+
+The same reviewer rechecked the corrected version (commit 7643c80) the same day: pass.
