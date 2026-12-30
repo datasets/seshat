@@ -9,6 +9,7 @@ Around 3000 BCE the largest state in this data, Egypt, had about 1 million peopl
 
 ## Stories from this data
 
+- [What did we learn by turning history into data?](https://datahub.io/blog/history-into-data): For 15 years a team has been turning what historians know into rows and columns. Here is what the big papers found, including the one that had to be withdrawn.
 - [Seshat: the history of 626 societies, as data](https://datahub.io/blog/seshat-global-history): Highlights from the data in three charts: how big states got, when belief in punishment after death spread, and what happened in 166 crises.
 
 ## Data
